@@ -1,0 +1,50 @@
+[
+  {
+    "pairs": 1,
+    "cycles": 374,
+    "read": 6,
+    "write": 4
+  },
+  {
+    "pairs": 2,
+    "cycles": 374,
+    "read": 12,
+    "write": 8
+  },
+  {
+    "pairs": 3,
+    "cycles": 374,
+    "read": 18,
+    "write": 12
+  },
+  {
+    "pairs": 4,
+    "cycles": 374,
+    "read": 24,
+    "write": 16
+  },
+  {
+    "pairs": 5,
+    "cycles": 380,
+    "read": 30,
+    "write": 20
+  },
+  {
+    "pairs": 7,
+    "cycles": 380,
+    "read": 42,
+    "write": 28
+  },
+  {
+    "pairs": 8,
+    "cycles": 380,
+    "read": 48,
+    "write": 32
+  },
+  {
+    "pairs": 25,
+    "cycles": 1493,
+    "read": 150,
+    "write": 100
+  }
+]

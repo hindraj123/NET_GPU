@@ -19,6 +19,19 @@ module inet_tb;
     wire [63:0] lane_read_addresses = dut.lsu_read_address;
     wire [63:0] lane_write_addresses = dut.lsu_write_address;
 
+    wire [7:0] core0_pc = dut.cores[0].core_instance.current_pc;
+    wire [31:0] core0_next_pc = dut.cores[0].core_instance.next_pc;
+    wire [2:0] core0_state = dut.cores[0].core_instance.core_state;
+    for (genvar core = 0; core < 2; core++) begin
+        for (genvar lane = 0; lane < 4; lane++) begin
+            always @(posedge clk)
+                if (!reset && dut.core_start[core] &&
+                    lane >= dut.core_thread_count[core*3 +: 3] &&
+                    lane_writes[4*core+lane] !== 1'b0)
+                    $fatal(1, "inactive lane write");
+        end
+    end
+    initial if ($test$plusargs("short_watchdog")) #10000 $fatal(1,"partial block timeout");
     initial begin
         if ($test$plusargs("vcd")) begin
             $dumpfile("execution.vcd");
