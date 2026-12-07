@@ -1,0 +1,3592 @@
+{
+  "format_version": 1,
+  "loops": 0,
+  "graph_ir": [
+    {
+      "ir": 0,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "16 : i64"
+      }
+    },
+    {
+      "ir": 1,
+      "op": "inet.port",
+      "operands": [
+        0
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 2,
+      "op": "inet.port",
+      "operands": [
+        0
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 3,
+      "op": "inet.port",
+      "operands": [
+        0
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 4,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "17 : i64"
+      }
+    },
+    {
+      "ir": 5,
+      "op": "inet.port",
+      "operands": [
+        4
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 6,
+      "op": "inet.port",
+      "operands": [
+        4
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 7,
+      "op": "inet.port",
+      "operands": [
+        4
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 8,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "18 : i64"
+      }
+    },
+    {
+      "ir": 9,
+      "op": "inet.port",
+      "operands": [
+        8
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 10,
+      "op": "inet.port",
+      "operands": [
+        8
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 11,
+      "op": "inet.port",
+      "operands": [
+        8
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 12,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "19 : i64"
+      }
+    },
+    {
+      "ir": 13,
+      "op": "inet.port",
+      "operands": [
+        12
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 14,
+      "op": "inet.port",
+      "operands": [
+        12
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 15,
+      "op": "inet.port",
+      "operands": [
+        12
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 16,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "20 : i64"
+      }
+    },
+    {
+      "ir": 17,
+      "op": "inet.port",
+      "operands": [
+        16
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 18,
+      "op": "inet.port",
+      "operands": [
+        16
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 19,
+      "op": "inet.port",
+      "operands": [
+        16
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 20,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "21 : i64"
+      }
+    },
+    {
+      "ir": 21,
+      "op": "inet.port",
+      "operands": [
+        20
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 22,
+      "op": "inet.port",
+      "operands": [
+        20
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 23,
+      "op": "inet.port",
+      "operands": [
+        20
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 24,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "22 : i64"
+      }
+    },
+    {
+      "ir": 25,
+      "op": "inet.port",
+      "operands": [
+        24
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 26,
+      "op": "inet.port",
+      "operands": [
+        24
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 27,
+      "op": "inet.port",
+      "operands": [
+        24
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 28,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "23 : i64"
+      }
+    },
+    {
+      "ir": 29,
+      "op": "inet.port",
+      "operands": [
+        28
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 30,
+      "op": "inet.port",
+      "operands": [
+        28
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 31,
+      "op": "inet.port",
+      "operands": [
+        28
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 32,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "24 : i64"
+      }
+    },
+    {
+      "ir": 33,
+      "op": "inet.port",
+      "operands": [
+        32
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 34,
+      "op": "inet.port",
+      "operands": [
+        32
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 35,
+      "op": "inet.port",
+      "operands": [
+        32
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 36,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "25 : i64"
+      }
+    },
+    {
+      "ir": 37,
+      "op": "inet.port",
+      "operands": [
+        36
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 38,
+      "op": "inet.port",
+      "operands": [
+        36
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 39,
+      "op": "inet.port",
+      "operands": [
+        36
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 40,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "26 : i64"
+      }
+    },
+    {
+      "ir": 41,
+      "op": "inet.port",
+      "operands": [
+        40
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 42,
+      "op": "inet.port",
+      "operands": [
+        40
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 43,
+      "op": "inet.port",
+      "operands": [
+        40
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 44,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "27 : i64"
+      }
+    },
+    {
+      "ir": 45,
+      "op": "inet.port",
+      "operands": [
+        44
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 46,
+      "op": "inet.port",
+      "operands": [
+        44
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 47,
+      "op": "inet.port",
+      "operands": [
+        44
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 48,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "28 : i64"
+      }
+    },
+    {
+      "ir": 49,
+      "op": "inet.port",
+      "operands": [
+        48
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 50,
+      "op": "inet.port",
+      "operands": [
+        48
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 51,
+      "op": "inet.port",
+      "operands": [
+        48
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 52,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "29 : i64"
+      }
+    },
+    {
+      "ir": 53,
+      "op": "inet.port",
+      "operands": [
+        52
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 54,
+      "op": "inet.port",
+      "operands": [
+        52
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 55,
+      "op": "inet.port",
+      "operands": [
+        52
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 56,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "30 : i64"
+      }
+    },
+    {
+      "ir": 57,
+      "op": "inet.port",
+      "operands": [
+        56
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 58,
+      "op": "inet.port",
+      "operands": [
+        56
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 59,
+      "op": "inet.port",
+      "operands": [
+        56
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 60,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "31 : i64"
+      }
+    },
+    {
+      "ir": 61,
+      "op": "inet.port",
+      "operands": [
+        60
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 62,
+      "op": "inet.port",
+      "operands": [
+        60
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 63,
+      "op": "inet.port",
+      "operands": [
+        60
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 64,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x000\""
+      }
+    },
+    {
+      "ir": 65,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x001\""
+      }
+    },
+    {
+      "ir": 66,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x002\""
+      }
+    },
+    {
+      "ir": 67,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x003\""
+      }
+    },
+    {
+      "ir": 68,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x004\""
+      }
+    },
+    {
+      "ir": 69,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x005\""
+      }
+    },
+    {
+      "ir": 70,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x006\""
+      }
+    },
+    {
+      "ir": 71,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x007\""
+      }
+    },
+    {
+      "ir": 72,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x008\""
+      }
+    },
+    {
+      "ir": 73,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x009\""
+      }
+    },
+    {
+      "ir": 74,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x010\""
+      }
+    },
+    {
+      "ir": 75,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x011\""
+      }
+    },
+    {
+      "ir": 76,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x012\""
+      }
+    },
+    {
+      "ir": 77,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x013\""
+      }
+    },
+    {
+      "ir": 78,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x014\""
+      }
+    },
+    {
+      "ir": 79,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x015\""
+      }
+    },
+    {
+      "ir": 80,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x016\""
+      }
+    },
+    {
+      "ir": 81,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x017\""
+      }
+    },
+    {
+      "ir": 82,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x018\""
+      }
+    },
+    {
+      "ir": 83,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x019\""
+      }
+    },
+    {
+      "ir": 84,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x020\""
+      }
+    },
+    {
+      "ir": 85,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x021\""
+      }
+    },
+    {
+      "ir": 86,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x022\""
+      }
+    },
+    {
+      "ir": 87,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x023\""
+      }
+    },
+    {
+      "ir": 88,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x024\""
+      }
+    },
+    {
+      "ir": 89,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x025\""
+      }
+    },
+    {
+      "ir": 90,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x026\""
+      }
+    },
+    {
+      "ir": 91,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x027\""
+      }
+    },
+    {
+      "ir": 92,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x028\""
+      }
+    },
+    {
+      "ir": 93,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x029\""
+      }
+    },
+    {
+      "ir": 94,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x030\""
+      }
+    },
+    {
+      "ir": 95,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x031\""
+      }
+    },
+    {
+      "ir": 96,
+      "op": "inet.wire",
+      "operands": [
+        1,
+        33
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 97,
+      "op": "inet.wire",
+      "operands": [
+        5,
+        37
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 98,
+      "op": "inet.wire",
+      "operands": [
+        9,
+        41
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 99,
+      "op": "inet.wire",
+      "operands": [
+        13,
+        45
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 100,
+      "op": "inet.wire",
+      "operands": [
+        17,
+        49
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 101,
+      "op": "inet.wire",
+      "operands": [
+        21,
+        53
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 102,
+      "op": "inet.wire",
+      "operands": [
+        25,
+        57
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 103,
+      "op": "inet.wire",
+      "operands": [
+        29,
+        61
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 104,
+      "op": "inet.wire",
+      "operands": [
+        67,
+        2
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 105,
+      "op": "inet.wire",
+      "operands": [
+        68,
+        3
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 106,
+      "op": "inet.wire",
+      "operands": [
+        69,
+        34
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 107,
+      "op": "inet.wire",
+      "operands": [
+        70,
+        35
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 108,
+      "op": "inet.wire",
+      "operands": [
+        71,
+        6
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 109,
+      "op": "inet.wire",
+      "operands": [
+        72,
+        7
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 110,
+      "op": "inet.wire",
+      "operands": [
+        73,
+        38
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 111,
+      "op": "inet.wire",
+      "operands": [
+        74,
+        39
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 112,
+      "op": "inet.wire",
+      "operands": [
+        75,
+        10
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 113,
+      "op": "inet.wire",
+      "operands": [
+        76,
+        11
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 114,
+      "op": "inet.wire",
+      "operands": [
+        77,
+        42
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 115,
+      "op": "inet.wire",
+      "operands": [
+        78,
+        43
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 116,
+      "op": "inet.wire",
+      "operands": [
+        79,
+        14
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 117,
+      "op": "inet.wire",
+      "operands": [
+        80,
+        15
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 118,
+      "op": "inet.wire",
+      "operands": [
+        81,
+        46
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 119,
+      "op": "inet.wire",
+      "operands": [
+        82,
+        47
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 120,
+      "op": "inet.wire",
+      "operands": [
+        83,
+        18
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 121,
+      "op": "inet.wire",
+      "operands": [
+        84,
+        19
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 122,
+      "op": "inet.wire",
+      "operands": [
+        85,
+        50
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 123,
+      "op": "inet.wire",
+      "operands": [
+        86,
+        51
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 124,
+      "op": "inet.wire",
+      "operands": [
+        87,
+        22
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 125,
+      "op": "inet.wire",
+      "operands": [
+        88,
+        23
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 126,
+      "op": "inet.wire",
+      "operands": [
+        89,
+        54
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 127,
+      "op": "inet.wire",
+      "operands": [
+        90,
+        55
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 128,
+      "op": "inet.wire",
+      "operands": [
+        91,
+        26
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 129,
+      "op": "inet.wire",
+      "operands": [
+        92,
+        27
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 130,
+      "op": "inet.wire",
+      "operands": [
+        93,
+        58
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 131,
+      "op": "inet.wire",
+      "operands": [
+        94,
+        59
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 132,
+      "op": "inet.wire",
+      "operands": [
+        95,
+        30
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 133,
+      "op": "inet.wire",
+      "operands": [
+        64,
+        31
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 134,
+      "op": "inet.wire",
+      "operands": [
+        65,
+        62
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 135,
+      "op": "inet.wire",
+      "operands": [
+        66,
+        63
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 136,
+      "op": "inet.rule",
+      "operands": [],
+      "attributes": {
+        "kind": "\"gg\""
+      }
+    },
+    {
+      "ir": 137,
+      "op": "inet.rule",
+      "operands": [],
+      "attributes": {
+        "kind": "\"dd\""
+      }
+    },
+    {
+      "ir": 138,
+      "op": "inet.rule",
+      "operands": [],
+      "attributes": {
+        "kind": "\"ee\""
+      }
+    },
+    {
+      "ir": 139,
+      "op": "inet.rule",
+      "operands": [],
+      "attributes": {
+        "kind": "\"ge\""
+      }
+    },
+    {
+      "ir": 140,
+      "op": "inet.rule",
+      "operands": [],
+      "attributes": {
+        "kind": "\"de\""
+      }
+    },
+    {
+      "ir": 141,
+      "op": "inet.rule",
+      "operands": [],
+      "attributes": {
+        "kind": "\"gd\""
+      }
+    },
+    {
+      "ir": 142,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        0,
+        32
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 143,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        4,
+        36
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 144,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        8,
+        40
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 145,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        12,
+        44
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 146,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        16,
+        48
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 147,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        20,
+        52
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 148,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        24,
+        56
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 149,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        28,
+        60
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 150,
+      "op": "inet.batch",
+      "operands": [
+        142,
+        149,
+        144,
+        146,
+        147,
+        143,
+        148,
+        145
+      ],
+      "attributes": {}
+    }
+  ],
+  "record_ir": [
+    {
+      "ir": 0,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "16 : i64"
+      }
+    },
+    {
+      "ir": 1,
+      "op": "inet.port",
+      "operands": [
+        0
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 2,
+      "op": "inet.port",
+      "operands": [
+        0
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 3,
+      "op": "inet.port",
+      "operands": [
+        0
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 4,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "17 : i64"
+      }
+    },
+    {
+      "ir": 5,
+      "op": "inet.port",
+      "operands": [
+        4
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 6,
+      "op": "inet.port",
+      "operands": [
+        4
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 7,
+      "op": "inet.port",
+      "operands": [
+        4
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 8,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "18 : i64"
+      }
+    },
+    {
+      "ir": 9,
+      "op": "inet.port",
+      "operands": [
+        8
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 10,
+      "op": "inet.port",
+      "operands": [
+        8
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 11,
+      "op": "inet.port",
+      "operands": [
+        8
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 12,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "19 : i64"
+      }
+    },
+    {
+      "ir": 13,
+      "op": "inet.port",
+      "operands": [
+        12
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 14,
+      "op": "inet.port",
+      "operands": [
+        12
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 15,
+      "op": "inet.port",
+      "operands": [
+        12
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 16,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "20 : i64"
+      }
+    },
+    {
+      "ir": 17,
+      "op": "inet.port",
+      "operands": [
+        16
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 18,
+      "op": "inet.port",
+      "operands": [
+        16
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 19,
+      "op": "inet.port",
+      "operands": [
+        16
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 20,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "21 : i64"
+      }
+    },
+    {
+      "ir": 21,
+      "op": "inet.port",
+      "operands": [
+        20
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 22,
+      "op": "inet.port",
+      "operands": [
+        20
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 23,
+      "op": "inet.port",
+      "operands": [
+        20
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 24,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "22 : i64"
+      }
+    },
+    {
+      "ir": 25,
+      "op": "inet.port",
+      "operands": [
+        24
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 26,
+      "op": "inet.port",
+      "operands": [
+        24
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 27,
+      "op": "inet.port",
+      "operands": [
+        24
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 28,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "23 : i64"
+      }
+    },
+    {
+      "ir": 29,
+      "op": "inet.port",
+      "operands": [
+        28
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 30,
+      "op": "inet.port",
+      "operands": [
+        28
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 31,
+      "op": "inet.port",
+      "operands": [
+        28
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 32,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "24 : i64"
+      }
+    },
+    {
+      "ir": 33,
+      "op": "inet.port",
+      "operands": [
+        32
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 34,
+      "op": "inet.port",
+      "operands": [
+        32
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 35,
+      "op": "inet.port",
+      "operands": [
+        32
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 36,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "25 : i64"
+      }
+    },
+    {
+      "ir": 37,
+      "op": "inet.port",
+      "operands": [
+        36
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 38,
+      "op": "inet.port",
+      "operands": [
+        36
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 39,
+      "op": "inet.port",
+      "operands": [
+        36
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 40,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "26 : i64"
+      }
+    },
+    {
+      "ir": 41,
+      "op": "inet.port",
+      "operands": [
+        40
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 42,
+      "op": "inet.port",
+      "operands": [
+        40
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 43,
+      "op": "inet.port",
+      "operands": [
+        40
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 44,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "27 : i64"
+      }
+    },
+    {
+      "ir": 45,
+      "op": "inet.port",
+      "operands": [
+        44
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 46,
+      "op": "inet.port",
+      "operands": [
+        44
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 47,
+      "op": "inet.port",
+      "operands": [
+        44
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 48,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "28 : i64"
+      }
+    },
+    {
+      "ir": 49,
+      "op": "inet.port",
+      "operands": [
+        48
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 50,
+      "op": "inet.port",
+      "operands": [
+        48
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 51,
+      "op": "inet.port",
+      "operands": [
+        48
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 52,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "29 : i64"
+      }
+    },
+    {
+      "ir": 53,
+      "op": "inet.port",
+      "operands": [
+        52
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 54,
+      "op": "inet.port",
+      "operands": [
+        52
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 55,
+      "op": "inet.port",
+      "operands": [
+        52
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 56,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "30 : i64"
+      }
+    },
+    {
+      "ir": 57,
+      "op": "inet.port",
+      "operands": [
+        56
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 58,
+      "op": "inet.port",
+      "operands": [
+        56
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 59,
+      "op": "inet.port",
+      "operands": [
+        56
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 60,
+      "op": "inet.agent",
+      "operands": [],
+      "attributes": {
+        "symbol": "\"Gamma\"",
+        "arity": "2 : i64",
+        "source_id": "31 : i64"
+      }
+    },
+    {
+      "ir": 61,
+      "op": "inet.port",
+      "operands": [
+        60
+      ],
+      "attributes": {
+        "index": "0 : i64"
+      }
+    },
+    {
+      "ir": 62,
+      "op": "inet.port",
+      "operands": [
+        60
+      ],
+      "attributes": {
+        "index": "1 : i64"
+      }
+    },
+    {
+      "ir": 63,
+      "op": "inet.port",
+      "operands": [
+        60
+      ],
+      "attributes": {
+        "index": "2 : i64"
+      }
+    },
+    {
+      "ir": 64,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x000\""
+      }
+    },
+    {
+      "ir": 65,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x001\""
+      }
+    },
+    {
+      "ir": 66,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x002\""
+      }
+    },
+    {
+      "ir": 67,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x003\""
+      }
+    },
+    {
+      "ir": 68,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x004\""
+      }
+    },
+    {
+      "ir": 69,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x005\""
+      }
+    },
+    {
+      "ir": 70,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x006\""
+      }
+    },
+    {
+      "ir": 71,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x007\""
+      }
+    },
+    {
+      "ir": 72,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x008\""
+      }
+    },
+    {
+      "ir": 73,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x009\""
+      }
+    },
+    {
+      "ir": 74,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x010\""
+      }
+    },
+    {
+      "ir": 75,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x011\""
+      }
+    },
+    {
+      "ir": 76,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x012\""
+      }
+    },
+    {
+      "ir": 77,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x013\""
+      }
+    },
+    {
+      "ir": 78,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x014\""
+      }
+    },
+    {
+      "ir": 79,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x015\""
+      }
+    },
+    {
+      "ir": 80,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x016\""
+      }
+    },
+    {
+      "ir": 81,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x017\""
+      }
+    },
+    {
+      "ir": 82,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x018\""
+      }
+    },
+    {
+      "ir": 83,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x019\""
+      }
+    },
+    {
+      "ir": 84,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x020\""
+      }
+    },
+    {
+      "ir": 85,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x021\""
+      }
+    },
+    {
+      "ir": 86,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x022\""
+      }
+    },
+    {
+      "ir": 87,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x023\""
+      }
+    },
+    {
+      "ir": 88,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x024\""
+      }
+    },
+    {
+      "ir": 89,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x025\""
+      }
+    },
+    {
+      "ir": 90,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x026\""
+      }
+    },
+    {
+      "ir": 91,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x027\""
+      }
+    },
+    {
+      "ir": 92,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x028\""
+      }
+    },
+    {
+      "ir": 93,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x029\""
+      }
+    },
+    {
+      "ir": 94,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x030\""
+      }
+    },
+    {
+      "ir": 95,
+      "op": "inet.boundary",
+      "operands": [],
+      "attributes": {
+        "label": "\"x031\""
+      }
+    },
+    {
+      "ir": 96,
+      "op": "inet.wire",
+      "operands": [
+        1,
+        33
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 97,
+      "op": "inet.wire",
+      "operands": [
+        5,
+        37
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 98,
+      "op": "inet.wire",
+      "operands": [
+        9,
+        41
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 99,
+      "op": "inet.wire",
+      "operands": [
+        13,
+        45
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 100,
+      "op": "inet.wire",
+      "operands": [
+        17,
+        49
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 101,
+      "op": "inet.wire",
+      "operands": [
+        21,
+        53
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 102,
+      "op": "inet.wire",
+      "operands": [
+        25,
+        57
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 103,
+      "op": "inet.wire",
+      "operands": [
+        29,
+        61
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 104,
+      "op": "inet.wire",
+      "operands": [
+        67,
+        2
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 105,
+      "op": "inet.wire",
+      "operands": [
+        68,
+        3
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 106,
+      "op": "inet.wire",
+      "operands": [
+        69,
+        34
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 107,
+      "op": "inet.wire",
+      "operands": [
+        70,
+        35
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 108,
+      "op": "inet.wire",
+      "operands": [
+        71,
+        6
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 109,
+      "op": "inet.wire",
+      "operands": [
+        72,
+        7
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 110,
+      "op": "inet.wire",
+      "operands": [
+        73,
+        38
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 111,
+      "op": "inet.wire",
+      "operands": [
+        74,
+        39
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 112,
+      "op": "inet.wire",
+      "operands": [
+        75,
+        10
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 113,
+      "op": "inet.wire",
+      "operands": [
+        76,
+        11
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 114,
+      "op": "inet.wire",
+      "operands": [
+        77,
+        42
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 115,
+      "op": "inet.wire",
+      "operands": [
+        78,
+        43
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 116,
+      "op": "inet.wire",
+      "operands": [
+        79,
+        14
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 117,
+      "op": "inet.wire",
+      "operands": [
+        80,
+        15
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 118,
+      "op": "inet.wire",
+      "operands": [
+        81,
+        46
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 119,
+      "op": "inet.wire",
+      "operands": [
+        82,
+        47
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 120,
+      "op": "inet.wire",
+      "operands": [
+        83,
+        18
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 121,
+      "op": "inet.wire",
+      "operands": [
+        84,
+        19
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 122,
+      "op": "inet.wire",
+      "operands": [
+        85,
+        50
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 123,
+      "op": "inet.wire",
+      "operands": [
+        86,
+        51
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 124,
+      "op": "inet.wire",
+      "operands": [
+        87,
+        22
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 125,
+      "op": "inet.wire",
+      "operands": [
+        88,
+        23
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 126,
+      "op": "inet.wire",
+      "operands": [
+        89,
+        54
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 127,
+      "op": "inet.wire",
+      "operands": [
+        90,
+        55
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 128,
+      "op": "inet.wire",
+      "operands": [
+        91,
+        26
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 129,
+      "op": "inet.wire",
+      "operands": [
+        92,
+        27
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 130,
+      "op": "inet.wire",
+      "operands": [
+        93,
+        58
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 131,
+      "op": "inet.wire",
+      "operands": [
+        94,
+        59
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 132,
+      "op": "inet.wire",
+      "operands": [
+        95,
+        30
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 133,
+      "op": "inet.wire",
+      "operands": [
+        64,
+        31
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 134,
+      "op": "inet.wire",
+      "operands": [
+        65,
+        62
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 135,
+      "op": "inet.wire",
+      "operands": [
+        66,
+        63
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 136,
+      "op": "inet.rule",
+      "operands": [],
+      "attributes": {
+        "kind": "\"gg\""
+      }
+    },
+    {
+      "ir": 137,
+      "op": "inet.rule",
+      "operands": [],
+      "attributes": {
+        "kind": "\"dd\""
+      }
+    },
+    {
+      "ir": 138,
+      "op": "inet.rule",
+      "operands": [],
+      "attributes": {
+        "kind": "\"ee\""
+      }
+    },
+    {
+      "ir": 139,
+      "op": "inet.rule",
+      "operands": [],
+      "attributes": {
+        "kind": "\"ge\""
+      }
+    },
+    {
+      "ir": 140,
+      "op": "inet.rule",
+      "operands": [],
+      "attributes": {
+        "kind": "\"de\""
+      }
+    },
+    {
+      "ir": 141,
+      "op": "inet.rule",
+      "operands": [],
+      "attributes": {
+        "kind": "\"gd\""
+      }
+    },
+    {
+      "ir": 142,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        0,
+        32
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 143,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        4,
+        36
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 144,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        8,
+        40
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 145,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        12,
+        44
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 146,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        16,
+        48
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 147,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        20,
+        52
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 148,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        24,
+        56
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 149,
+      "op": "inet.active_pair",
+      "operands": [
+        136,
+        28,
+        60
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 150,
+      "op": "inet.rewrite_record",
+      "operands": [
+        142
+      ],
+      "attributes": {
+        "fresh": "[]",
+        "joins": "[\"L1 R2\", \"L2 R1\"]"
+      }
+    },
+    {
+      "ir": 151,
+      "op": "inet.rewrite_record",
+      "operands": [
+        149
+      ],
+      "attributes": {
+        "fresh": "[]",
+        "joins": "[\"L1 R2\", \"L2 R1\"]"
+      }
+    },
+    {
+      "ir": 152,
+      "op": "inet.rewrite_record",
+      "operands": [
+        144
+      ],
+      "attributes": {
+        "fresh": "[]",
+        "joins": "[\"L1 R2\", \"L2 R1\"]"
+      }
+    },
+    {
+      "ir": 153,
+      "op": "inet.rewrite_record",
+      "operands": [
+        146
+      ],
+      "attributes": {
+        "fresh": "[]",
+        "joins": "[\"L1 R2\", \"L2 R1\"]"
+      }
+    },
+    {
+      "ir": 154,
+      "op": "inet.rewrite_record",
+      "operands": [
+        147
+      ],
+      "attributes": {
+        "fresh": "[]",
+        "joins": "[\"L1 R2\", \"L2 R1\"]"
+      }
+    },
+    {
+      "ir": 155,
+      "op": "inet.rewrite_record",
+      "operands": [
+        143
+      ],
+      "attributes": {
+        "fresh": "[]",
+        "joins": "[\"L1 R2\", \"L2 R1\"]"
+      }
+    },
+    {
+      "ir": 156,
+      "op": "inet.rewrite_record",
+      "operands": [
+        148
+      ],
+      "attributes": {
+        "fresh": "[]",
+        "joins": "[\"L1 R2\", \"L2 R1\"]"
+      }
+    },
+    {
+      "ir": 157,
+      "op": "inet.rewrite_record",
+      "operands": [
+        145
+      ],
+      "attributes": {
+        "fresh": "[]",
+        "joins": "[\"L1 R2\", \"L2 R1\"]"
+      }
+    }
+  ],
+  "lanes": [
+    {
+      "thread": 0,
+      "source_agents": [
+        16,
+        24
+      ],
+      "pair_ir": 142,
+      "batch_ir": 150,
+      "record_ir": 150,
+      "record_offset": 48,
+      "shared_pc_range": [
+        0,
+        27
+      ],
+      "record_addresses": [
+        48,
+        56,
+        64,
+        72
+      ]
+    },
+    {
+      "thread": 1,
+      "source_agents": [
+        23,
+        31
+      ],
+      "pair_ir": 149,
+      "batch_ir": 150,
+      "record_ir": 151,
+      "record_offset": 49,
+      "shared_pc_range": [
+        0,
+        27
+      ],
+      "record_addresses": [
+        49,
+        57,
+        65,
+        73
+      ]
+    },
+    {
+      "thread": 2,
+      "source_agents": [
+        18,
+        26
+      ],
+      "pair_ir": 144,
+      "batch_ir": 150,
+      "record_ir": 152,
+      "record_offset": 50,
+      "shared_pc_range": [
+        0,
+        27
+      ],
+      "record_addresses": [
+        50,
+        58,
+        66,
+        74
+      ]
+    },
+    {
+      "thread": 3,
+      "source_agents": [
+        20,
+        28
+      ],
+      "pair_ir": 146,
+      "batch_ir": 150,
+      "record_ir": 153,
+      "record_offset": 51,
+      "shared_pc_range": [
+        0,
+        27
+      ],
+      "record_addresses": [
+        51,
+        59,
+        67,
+        75
+      ]
+    },
+    {
+      "thread": 4,
+      "source_agents": [
+        21,
+        29
+      ],
+      "pair_ir": 147,
+      "batch_ir": 150,
+      "record_ir": 154,
+      "record_offset": 52,
+      "shared_pc_range": [
+        0,
+        27
+      ],
+      "record_addresses": [
+        52,
+        60,
+        68,
+        76
+      ]
+    },
+    {
+      "thread": 5,
+      "source_agents": [
+        17,
+        25
+      ],
+      "pair_ir": 143,
+      "batch_ir": 150,
+      "record_ir": 155,
+      "record_offset": 53,
+      "shared_pc_range": [
+        0,
+        27
+      ],
+      "record_addresses": [
+        53,
+        61,
+        69,
+        77
+      ]
+    },
+    {
+      "thread": 6,
+      "source_agents": [
+        22,
+        30
+      ],
+      "pair_ir": 148,
+      "batch_ir": 150,
+      "record_ir": 156,
+      "record_offset": 54,
+      "shared_pc_range": [
+        0,
+        27
+      ],
+      "record_addresses": [
+        54,
+        62,
+        70,
+        78
+      ]
+    },
+    {
+      "thread": 7,
+      "source_agents": [
+        19,
+        27
+      ],
+      "pair_ir": 145,
+      "batch_ir": 150,
+      "record_ir": 157,
+      "record_offset": 55,
+      "shared_pc_range": [
+        0,
+        27
+      ],
+      "record_addresses": [
+        55,
+        63,
+        71,
+        79
+      ]
+    }
+  ],
+  "endpoint_ids": [
+    [
+      "boundary",
+      "x000"
+    ],
+    [
+      "boundary",
+      "x001"
+    ],
+    [
+      "boundary",
+      "x002"
+    ],
+    [
+      "boundary",
+      "x003"
+    ],
+    [
+      "boundary",
+      "x004"
+    ],
+    [
+      "boundary",
+      "x005"
+    ],
+    [
+      "boundary",
+      "x006"
+    ],
+    [
+      "boundary",
+      "x007"
+    ],
+    [
+      "boundary",
+      "x008"
+    ],
+    [
+      "boundary",
+      "x009"
+    ],
+    [
+      "boundary",
+      "x010"
+    ],
+    [
+      "boundary",
+      "x011"
+    ],
+    [
+      "boundary",
+      "x012"
+    ],
+    [
+      "boundary",
+      "x013"
+    ],
+    [
+      "boundary",
+      "x014"
+    ],
+    [
+      "boundary",
+      "x015"
+    ],
+    [
+      "boundary",
+      "x016"
+    ],
+    [
+      "boundary",
+      "x017"
+    ],
+    [
+      "boundary",
+      "x018"
+    ],
+    [
+      "boundary",
+      "x019"
+    ],
+    [
+      "boundary",
+      "x020"
+    ],
+    [
+      "boundary",
+      "x021"
+    ],
+    [
+      "boundary",
+      "x022"
+    ],
+    [
+      "boundary",
+      "x023"
+    ],
+    [
+      "boundary",
+      "x024"
+    ],
+    [
+      "boundary",
+      "x025"
+    ],
+    [
+      "boundary",
+      "x026"
+    ],
+    [
+      "boundary",
+      "x027"
+    ],
+    [
+      "boundary",
+      "x028"
+    ],
+    [
+      "boundary",
+      "x029"
+    ],
+    [
+      "boundary",
+      "x030"
+    ],
+    [
+      "boundary",
+      "x031"
+    ]
+  ],
+  "target_ir": [
+    {
+      "ir": 0,
+      "op": "tinygpu.global_id",
+      "operands": [],
+      "attributes": {}
+    },
+    {
+      "ir": 1,
+      "op": "arith.constant",
+      "operands": [],
+      "attributes": {}
+    },
+    {
+      "ir": 2,
+      "op": "arith.addi",
+      "operands": [
+        0,
+        1
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 3,
+      "op": "tinygpu.load",
+      "operands": [
+        0
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 4,
+      "op": "arith.constant",
+      "operands": [],
+      "attributes": {}
+    },
+    {
+      "ir": 5,
+      "op": "arith.addi",
+      "operands": [
+        0,
+        4
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 6,
+      "op": "tinygpu.load",
+      "operands": [
+        5
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 7,
+      "op": "tinygpu.load",
+      "operands": [
+        3
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 8,
+      "op": "tinygpu.store",
+      "operands": [
+        2,
+        7
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 9,
+      "op": "arith.constant",
+      "operands": [],
+      "attributes": {}
+    },
+    {
+      "ir": 10,
+      "op": "arith.addi",
+      "operands": [
+        6,
+        9
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 11,
+      "op": "tinygpu.load",
+      "operands": [
+        10
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 12,
+      "op": "arith.constant",
+      "operands": [],
+      "attributes": {}
+    },
+    {
+      "ir": 13,
+      "op": "arith.addi",
+      "operands": [
+        2,
+        12
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 14,
+      "op": "tinygpu.store",
+      "operands": [
+        13,
+        11
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 15,
+      "op": "arith.constant",
+      "operands": [],
+      "attributes": {}
+    },
+    {
+      "ir": 16,
+      "op": "arith.addi",
+      "operands": [
+        3,
+        15
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 17,
+      "op": "tinygpu.load",
+      "operands": [
+        16
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 18,
+      "op": "arith.constant",
+      "operands": [],
+      "attributes": {}
+    },
+    {
+      "ir": 19,
+      "op": "arith.addi",
+      "operands": [
+        2,
+        18
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 20,
+      "op": "tinygpu.store",
+      "operands": [
+        19,
+        17
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 21,
+      "op": "tinygpu.load",
+      "operands": [
+        6
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 22,
+      "op": "arith.constant",
+      "operands": [],
+      "attributes": {}
+    },
+    {
+      "ir": 23,
+      "op": "arith.addi",
+      "operands": [
+        2,
+        22
+      ],
+      "attributes": {}
+    },
+    {
+      "ir": 24,
+      "op": "tinygpu.store",
+      "operands": [
+        23,
+        21
+      ],
+      "attributes": {}
+    }
+  ],
+  "shared_kernel_pcs": [
+    {
+      "pc": 0,
+      "word": 20702,
+      "target_op": 0,
+      "op": "tinygpu.global_id",
+      "role": "locate descriptors and output slot"
+    },
+    {
+      "pc": 1,
+      "word": 12303,
+      "target_op": 0,
+      "op": "tinygpu.global_id",
+      "role": "locate descriptors and output slot"
+    },
+    {
+      "pc": 2,
+      "word": 37168,
+      "target_op": 1,
+      "op": "arith.constant",
+      "role": "locate descriptors and output slot"
+    },
+    {
+      "pc": 3,
+      "word": 12545,
+      "target_op": 2,
+      "op": "arith.addi",
+      "role": "locate descriptors and output slot"
+    },
+    {
+      "pc": 4,
+      "word": 29184,
+      "target_op": 3,
+      "op": "tinygpu.load",
+      "role": "locate descriptors and output slot"
+    },
+    {
+      "pc": 5,
+      "word": 37640,
+      "target_op": 4,
+      "op": "arith.constant",
+      "role": "locate descriptors and output slot"
+    },
+    {
+      "pc": 6,
+      "word": 12291,
+      "target_op": 5,
+      "op": "arith.addi",
+      "role": "locate descriptors and output slot"
+    },
+    {
+      "pc": 7,
+      "word": 28672,
+      "target_op": 6,
+      "op": "tinygpu.load",
+      "role": "locate descriptors and output slot"
+    },
+    {
+      "pc": 8,
+      "word": 29472,
+      "target_op": 7,
+      "op": "tinygpu.load",
+      "role": "record byte 0 from L1"
+    },
+    {
+      "pc": 9,
+      "word": 32787,
+      "target_op": 8,
+      "op": "tinygpu.store",
+      "role": "record byte 0 from L1"
+    },
+    {
+      "pc": 10,
+      "word": 37648,
+      "target_op": 9,
+      "op": "arith.constant",
+      "role": "record byte 1 from R2"
+    },
+    {
+      "pc": 11,
+      "word": 13059,
+      "target_op": 10,
+      "op": "arith.addi",
+      "role": "record byte 1 from R2"
+    },
+    {
+      "pc": 12,
+      "word": 29488,
+      "target_op": 11,
+      "op": "tinygpu.load",
+      "role": "record byte 1 from R2"
+    },
+    {
+      "pc": 13,
+      "word": 37896,
+      "target_op": 12,
+      "op": "arith.constant",
+      "role": "record byte 1 from R2"
+    },
+    {
+      "pc": 14,
+      "word": 13332,
+      "target_op": 13,
+      "op": "arith.addi",
+      "role": "record byte 1 from R2"
+    },
+    {
+      "pc": 15,
+      "word": 32835,
+      "target_op": 14,
+      "op": "tinygpu.store",
+      "role": "record byte 1 from R2"
+    },
+    {
+      "pc": 16,
+      "word": 37648,
+      "target_op": 15,
+      "op": "arith.constant",
+      "role": "record byte 2 from L2"
+    },
+    {
+      "pc": 17,
+      "word": 12835,
+      "target_op": 16,
+      "op": "arith.addi",
+      "role": "record byte 2 from L2"
+    },
+    {
+      "pc": 18,
+      "word": 29216,
+      "target_op": 17,
+      "op": "tinygpu.load",
+      "role": "record byte 2 from L2"
+    },
+    {
+      "pc": 19,
+      "word": 37648,
+      "target_op": 18,
+      "op": "arith.constant",
+      "role": "record byte 2 from L2"
+    },
+    {
+      "pc": 20,
+      "word": 13075,
+      "target_op": 19,
+      "op": "arith.addi",
+      "role": "record byte 2 from L2"
+    },
+    {
+      "pc": 21,
+      "word": 32818,
+      "target_op": 20,
+      "op": "tinygpu.store",
+      "role": "record byte 2 from L2"
+    },
+    {
+      "pc": 22,
+      "word": 28672,
+      "target_op": 21,
+      "op": "tinygpu.load",
+      "role": "record byte 3 from R1"
+    },
+    {
+      "pc": 23,
+      "word": 37400,
+      "target_op": 22,
+      "op": "arith.constant",
+      "role": "record byte 3 from R1"
+    },
+    {
+      "pc": 24,
+      "word": 12562,
+      "target_op": 23,
+      "op": "arith.addi",
+      "role": "record byte 3 from R1"
+    },
+    {
+      "pc": 25,
+      "word": 32784,
+      "target_op": 24,
+      "op": "tinygpu.store",
+      "role": "record byte 3 from R1"
+    },
+    {
+      "pc": 26,
+      "word": 61440,
+      "target_op": null,
+      "op": "RET",
+      "role": "finish"
+    }
+  ],
+  "memory_layout": {
+    "descriptors": "soa",
+    "adjacency": "soa",
+    "records": "soa"
+  },
+  "layout_request": "soa",
+  "predicted_word_transactions": 28,
+  "imported_source_ids": {
+    "16": 16,
+    "17": 17,
+    "18": 18,
+    "19": 19,
+    "20": 20,
+    "21": 21,
+    "22": 22,
+    "23": 23,
+    "24": 24,
+    "25": 25,
+    "26": 26,
+    "27": 27,
+    "28": 28,
+    "29": 29,
+    "30": 30,
+    "31": 31
+  }
+}

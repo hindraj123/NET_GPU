@@ -2,6 +2,7 @@
 from dataclasses import dataclass
 import json
 from pathlib import Path
+from xdsl.context import Context
 from xdsl.dialects import arith
 from xdsl.dialects.builtin import ModuleOp, i8
 
@@ -10,10 +11,11 @@ from tinygpu.backend import encode
 from tinygpu.dialect import GlobalId, Load, Store
 from . import dialect as d
 from .lowering import lower
+from .layout import Layout, SelectLayout, cost
 from .snapshot import endpoint_key, from_net, graph_of
 
 
-def _kernel(count, joins):
+def _kernel(count, joins, layout):
     ops, roles = [], []
     role = "locate descriptors and output slot"
 
@@ -32,15 +34,19 @@ def _kernel(count, joins):
         return emit(Load.create(operands=[addr], result_types=[i8]))
 
     tid = emit(GlobalId.create(result_types=[i8]))
-    descriptor = emit(arith.MuliOp(tid, const(2)))
-    output = add(emit(arith.MuliOp(tid, const(4))), const(count * 6))
-    bases = {"L": load(descriptor), "R": load(add(descriptor, const(1)))}
+    descriptor = emit(arith.MuliOp(tid, const(2))) if layout.descriptors == "aos" else tid
+    record_index = emit(arith.MuliOp(tid, const(4))) if layout.records == "aos" else tid
+    output = add(record_index, const(count * 6))
+    bases = {"L": load(descriptor),
+             "R": load(add(descriptor, const(layout.descriptor(count, 0, 1))))}
     for index, name in enumerate(token for join in joins for token in join.split()):
         role = f"record byte {index} from {name}"
-        offset = int(name[1:]) - 1
+        field = int(name[1:]) - 1
+        peer_offset = layout.peer(count, 0, field) - layout.peer(count, 0, 0)
+        record_offset = layout.record(count, 0, index) - layout.record(count, 0, 0)
         ptr = bases[name[0]]
-        value = load(add(ptr, const(offset)) if offset else ptr)
-        dest = add(output, const(index)) if index else output
+        value = load(add(ptr, const(peer_offset)) if peer_offset else ptr)
+        dest = add(output, const(record_offset)) if record_offset else output
         emit(Store.create(operands=[dest, value]))
     module = ModuleOp(ops)
     words = encode(module)
@@ -63,6 +69,7 @@ class Launch:
     lowered: ModuleOp
     target: ModuleOp
     words: tuple
+    layout: Layout
     memory: bytes
     pairs: tuple
     peers: tuple
@@ -89,8 +96,7 @@ class Launch:
             if (net.wires.get(a.principal) != b.principal
                     or tuple(net.wires.get(p) for p in aux) != original):
                 raise ValueError("stale launch")
-            start = 6*n + 4*t
-            ids = memory[start:start+4]
+            ids = [memory[self.layout.record(n,t,f)] for f in range(4)]
             if any(i >= len(self.endpoints) for i in ids):
                 raise ValueError("invalid record endpoint")
             ends = tuple(self.endpoints[i] for i in ids)
@@ -108,11 +114,14 @@ class Launch:
             net._splice(*plan)
 
 
-def prepare(net, pairs=None):
+def prepare(net, pairs=None, *, layout="aos"):
     """Compile one nonempty Gamma/Gamma snapshot batch against the live host net."""
     module = from_net(net, pairs)
     lowered = lower(module)
+    requested = ",".join(layout.fields) if isinstance(layout, Layout) else layout
+    SelectLayout(requested).apply(Context(), lowered)
     graph = graph_of(lowered)
+    layout = Layout(*(v.data for v in graph.memory_layout))
     ops = list(graph.body.block.ops)
     records = [op for op in ops if isinstance(op, d.RecordOp)]
     n = len(records)
@@ -136,16 +145,23 @@ def prepare(net, pairs=None):
     mem = bytearray(256)
     # Node slots follow agent ID, independently of the scheduled pair order.
     nodes = sorted((a for pair in active for a in pair), key=lambda a:a.id)
-    bases = {a:2*n + 2*i for i,a in enumerate(nodes)}
-    for t, (a,b) in enumerate(active):
-        mem[2*t:2*t+2] = bytes((bases[a], bases[b]))
-        for node in (a,b):
-            base = bases[node]
-            mem[base:base+2] = bytes(ids[net.wires[p]] for p in node.auxiliary)
+    slots = {a:i for i,a in enumerate(nodes)}
+    for t, pair in enumerate(active):
+        for side,node in enumerate(pair):
+            base = layout.peer(n,slots[node],0)
+            mem[layout.descriptor(n,t,side)] = base
+            for f,port in enumerate(node.auxiliary):
+                mem[layout.peer(n,slots[node],f)] = ids[net.wires[port]]
     mem[6*n:10*n] = bytes([255]) * (4*n)
-    target, words, pcs = _kernel(n, [s.data for s in records[0].joins])
+    target, words, pcs = _kernel(n, [s.data for s in records[0].joins], layout)
     meta = _provenance(module, ops, records, active, ends, target, pcs)
-    return Launch(module, lowered, target, words, bytes(mem), tuple(active), tuple(peers), ends, meta)
+    meta["memory_layout"] = dict(zip(("descriptors","adjacency","records"), layout.fields))
+    meta["layout_request"] = requested
+    meta["predicted_word_transactions"] = cost(layout, [(a.id,b.id) for a,b in active])
+    for t,lane in enumerate(meta["lanes"]):
+        offsets = [layout.record(n,t,f) for f in range(4)]
+        lane.update(record_offset=offsets[0], record_addresses=offsets)
+    return Launch(module, lowered, target, words, layout, bytes(mem), tuple(active), tuple(peers), ends, meta)
 
 
 def _describe(ops):

@@ -1,0 +1,471 @@
+{
+  "layout": [
+    "soa",
+    "soa",
+    "soa"
+  ],
+  "threads": 4,
+  "words": 27,
+  "emulator": {
+    "byte_transactions": {
+      "read": 24,
+      "write": 16
+    },
+    "lane_groups": [
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 4,
+        "table": "descriptors",
+        "indirect": false,
+        "direction": "read",
+        "addresses": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 7,
+        "table": "descriptors",
+        "indirect": false,
+        "direction": "read",
+        "addresses": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 8,
+        "table": "adjacency",
+        "indirect": true,
+        "direction": "read",
+        "addresses": [
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 9,
+        "table": "records",
+        "indirect": false,
+        "direction": "write",
+        "addresses": [
+          24,
+          25,
+          26,
+          27
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 12,
+        "table": "adjacency",
+        "indirect": true,
+        "direction": "read",
+        "addresses": [
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 15,
+        "table": "records",
+        "indirect": false,
+        "direction": "write",
+        "addresses": [
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 18,
+        "table": "adjacency",
+        "indirect": true,
+        "direction": "read",
+        "addresses": [
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 21,
+        "table": "records",
+        "indirect": false,
+        "direction": "write",
+        "addresses": [
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 22,
+        "table": "adjacency",
+        "indirect": true,
+        "direction": "read",
+        "addresses": [
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 25,
+        "table": "records",
+        "indirect": false,
+        "direction": "write",
+        "addresses": [
+          36,
+          37,
+          38,
+          39
+        ]
+      }
+    ],
+    "predicted_aligned_word_transactions": {
+      "read": 6,
+      "write": 4
+    }
+  },
+  "static_predicted_words": 10,
+  "rtl": {
+    "launch_cycles": 334,
+    "transactions": [
+      {
+        "cycle": 57,
+        "channel": 0,
+        "direction": "read",
+        "address": 0,
+        "value": 8
+      },
+      {
+        "cycle": 57,
+        "channel": 1,
+        "direction": "read",
+        "address": 1,
+        "value": 9
+      },
+      {
+        "cycle": 57,
+        "channel": 2,
+        "direction": "read",
+        "address": 2,
+        "value": 10
+      },
+      {
+        "cycle": 57,
+        "channel": 3,
+        "direction": "read",
+        "address": 3,
+        "value": 11
+      },
+      {
+        "cycle": 93,
+        "channel": 0,
+        "direction": "read",
+        "address": 4,
+        "value": 12
+      },
+      {
+        "cycle": 93,
+        "channel": 1,
+        "direction": "read",
+        "address": 5,
+        "value": 13
+      },
+      {
+        "cycle": 93,
+        "channel": 2,
+        "direction": "read",
+        "address": 6,
+        "value": 14
+      },
+      {
+        "cycle": 93,
+        "channel": 3,
+        "direction": "read",
+        "address": 7,
+        "value": 15
+      },
+      {
+        "cycle": 109,
+        "channel": 0,
+        "direction": "read",
+        "address": 8,
+        "value": 0
+      },
+      {
+        "cycle": 109,
+        "channel": 1,
+        "direction": "read",
+        "address": 9,
+        "value": 4
+      },
+      {
+        "cycle": 109,
+        "channel": 2,
+        "direction": "read",
+        "address": 10,
+        "value": 8
+      },
+      {
+        "cycle": 109,
+        "channel": 3,
+        "direction": "read",
+        "address": 11,
+        "value": 12
+      },
+      {
+        "cycle": 125,
+        "channel": 0,
+        "direction": "write",
+        "address": 24,
+        "value": 0
+      },
+      {
+        "cycle": 125,
+        "channel": 1,
+        "direction": "write",
+        "address": 25,
+        "value": 4
+      },
+      {
+        "cycle": 125,
+        "channel": 2,
+        "direction": "write",
+        "address": 26,
+        "value": 8
+      },
+      {
+        "cycle": 125,
+        "channel": 3,
+        "direction": "write",
+        "address": 27,
+        "value": 12
+      },
+      {
+        "cycle": 161,
+        "channel": 0,
+        "direction": "read",
+        "address": 20,
+        "value": 3
+      },
+      {
+        "cycle": 161,
+        "channel": 1,
+        "direction": "read",
+        "address": 21,
+        "value": 7
+      },
+      {
+        "cycle": 161,
+        "channel": 2,
+        "direction": "read",
+        "address": 22,
+        "value": 11
+      },
+      {
+        "cycle": 161,
+        "channel": 3,
+        "direction": "read",
+        "address": 23,
+        "value": 15
+      },
+      {
+        "cycle": 197,
+        "channel": 0,
+        "direction": "write",
+        "address": 28,
+        "value": 3
+      },
+      {
+        "cycle": 197,
+        "channel": 1,
+        "direction": "write",
+        "address": 29,
+        "value": 7
+      },
+      {
+        "cycle": 197,
+        "channel": 2,
+        "direction": "write",
+        "address": 30,
+        "value": 11
+      },
+      {
+        "cycle": 197,
+        "channel": 3,
+        "direction": "write",
+        "address": 31,
+        "value": 15
+      },
+      {
+        "cycle": 233,
+        "channel": 0,
+        "direction": "read",
+        "address": 16,
+        "value": 1
+      },
+      {
+        "cycle": 233,
+        "channel": 1,
+        "direction": "read",
+        "address": 17,
+        "value": 5
+      },
+      {
+        "cycle": 233,
+        "channel": 2,
+        "direction": "read",
+        "address": 18,
+        "value": 9
+      },
+      {
+        "cycle": 233,
+        "channel": 3,
+        "direction": "read",
+        "address": 19,
+        "value": 13
+      },
+      {
+        "cycle": 269,
+        "channel": 0,
+        "direction": "write",
+        "address": 32,
+        "value": 1
+      },
+      {
+        "cycle": 269,
+        "channel": 1,
+        "direction": "write",
+        "address": 33,
+        "value": 5
+      },
+      {
+        "cycle": 269,
+        "channel": 2,
+        "direction": "write",
+        "address": 34,
+        "value": 9
+      },
+      {
+        "cycle": 269,
+        "channel": 3,
+        "direction": "write",
+        "address": 35,
+        "value": 13
+      },
+      {
+        "cycle": 285,
+        "channel": 0,
+        "direction": "read",
+        "address": 12,
+        "value": 2
+      },
+      {
+        "cycle": 285,
+        "channel": 1,
+        "direction": "read",
+        "address": 13,
+        "value": 6
+      },
+      {
+        "cycle": 285,
+        "channel": 2,
+        "direction": "read",
+        "address": 14,
+        "value": 10
+      },
+      {
+        "cycle": 285,
+        "channel": 3,
+        "direction": "read",
+        "address": 15,
+        "value": 14
+      },
+      {
+        "cycle": 321,
+        "channel": 0,
+        "direction": "write",
+        "address": 36,
+        "value": 2
+      },
+      {
+        "cycle": 321,
+        "channel": 1,
+        "direction": "write",
+        "address": 37,
+        "value": 6
+      },
+      {
+        "cycle": 321,
+        "channel": 2,
+        "direction": "write",
+        "address": 38,
+        "value": 10
+      },
+      {
+        "cycle": 321,
+        "channel": 3,
+        "direction": "write",
+        "address": 39,
+        "value": 14
+      }
+    ],
+    "byte_transactions": {
+      "read": 24,
+      "write": 16
+    }
+  }
+}

@@ -2,7 +2,7 @@
 from xdsl.dialects.builtin import ArrayAttr, IntegerAttr, StringAttr
 from xdsl.ir import Dialect, ParametrizedAttribute, TypeAttribute
 from xdsl.irdl import (IRDLOperation, attr_def, irdl_attr_definition, irdl_op_definition,
-                       operand_def, region_def, result_def, traits_def, var_operand_def)
+                       operand_def, opt_attr_def, region_def, result_def, traits_def, var_operand_def)
 from xdsl.traits import NoTerminator
 from xdsl.utils.exceptions import VerifyException
 
@@ -93,11 +93,16 @@ class GraphOp(IRDLOperation):
     name = "inet.graph"
     body = region_def("single_block")
     loops = attr_def(IntegerAttr)
+    memory_layout = opt_attr_def(ArrayAttr[StringAttr])
     traits = traits_def(NoTerminator())
 
     def verify_(self):
         from .snapshot import decode
         try:
+            if self.memory_layout is not None:
+                fields = [attr.data for attr in self.memory_layout]
+                if len(fields) != 3 or any(v not in ("aos", "soa") for v in fields):
+                    raise ValueError("expected descriptor, adjacency and record layouts")
             decode(self)
         except (ValueError, KeyError, IndexError) as error:
             raise VerifyException(f"invalid inet graph: {error}") from error

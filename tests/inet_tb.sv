@@ -12,6 +12,24 @@ module inet_tb;
     wire [31:0] read_addr, write_addr, read_data, write_data;
     integer reads = 0, writes = 0;
 
+    integer cycle = 0, start_cycle, trace_fd;
+    wire [1:0] core_start = dut.core_start, core_done = dut.core_done;
+    wire [15:0] core_blocks = dut.core_block_id;
+    wire [7:0] lane_reads = dut.lsu_read_valid, lane_writes = dut.lsu_write_valid;
+    wire [63:0] lane_read_addresses = dut.lsu_read_address;
+    wire [63:0] lane_write_addresses = dut.lsu_write_address;
+
+    initial begin
+        if ($test$plusargs("vcd")) begin
+            $dumpfile("execution.vcd");
+            $dumpvars(1, inet_tb);
+        end
+        if ($test$plusargs("trace")) begin
+            trace_fd = $fopen("transactions.csv", "w");
+            if (!trace_fd) $fatal(1, "cannot open trace");
+        end
+    end
+
     gpu dut(.clk(clk), .reset(reset), .start(start), .done(done),
         .device_control_write_enable(configure), .device_control_data(threads[7:0]),
         .program_mem_read_valid(), .program_mem_read_address(pc),
@@ -25,7 +43,15 @@ module inet_tb;
         assign read_data[ch*8 +: 8] = ram[read_addr[ch*8 +: 8]];
     end
     always @(posedge clk) begin
+        cycle = cycle + 1;
         for (integer ch = 0; ch < 4; ch++) begin
+            // The testbench ties all external ready lines high.
+            if (trace_fd && read_valid[ch])
+                $fdisplay(trace_fd,"%0d,%0d,read,%0d,%0d",cycle,ch,
+                          read_addr[ch*8 +: 8],read_data[ch*8 +: 8]);
+            if (trace_fd && write_valid[ch])
+                $fdisplay(trace_fd,"%0d,%0d,write,%0d,%0d",cycle,ch,
+                          write_addr[ch*8 +: 8],write_data[ch*8 +: 8]);
             if (read_valid[ch]) reads = reads + 1;
             if (write_valid[ch]) begin
                 if (write_addr[ch*8 +: 8] < 6*threads || write_addr[ch*8 +: 8] >= 10*threads)
@@ -45,11 +71,14 @@ module inet_tb;
         configure = 1;
         @(negedge clk);
         configure = 0;
+        start_cycle = cycle;
         start = 1;
         wait (done);
         @(negedge clk);
+        if (trace_fd) $fclose(trace_fd);
         $writememh("returned.hex", ram);
         $display("INET RTL: %0d byte reads, %0d byte writes", reads, writes);
+        $display("LAUNCH_CYCLES %0d", cycle - start_cycle);
         $finish;
     end
     initial #1000000 $fatal(1, "kernel timed out");

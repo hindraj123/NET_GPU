@@ -70,3 +70,49 @@ Run `scripts/smoke_test.sh` for compiler and emulator tests. Set `TINYGPU_RTL`
 to the upstream checkout to include the two-input RTL rewrite test. Set
 `SV2V` if sv2v is outside PATH. The existing `scripts/rtl_smoke.sh` runs the
 separate matrix multiplication baseline.
+
+## Memory layouts and profiling
+
+`prepare(net, pairs)` preserves the Phase 2B AoS kernel. Choose
+`layout="soa"` for SoA throughout, `layout="aos,soa,soa"` to configure
+descriptors, adjacency and output separately, or `layout="auto"` to run the
+xDSL layout selection pass. The lowered graph's `memory_layout` attribute
+records the three choices. The host and target use the same layout formulas.
+
+For a table with C items and W fields, AoS uses offset item × W + field.
+SoA uses field × C + item. The 2N, 4N and 4N byte regions retain their bases
+and capacity across all layouts. Descriptor contents are byte pointers to the
+first adjacency field. Endpoint IDs are data: changing only peer IDs can change
+the result without changing the addresses fetched. Permuting descriptors can
+change the gather addresses themselves.
+
+Automatic selection scores all eight layouts on the concrete snapshot.
+For each block of up to four neighboring lanes and each scalar memory instruction,
+count distinct aligned four-byte words. Sum across instructions, without caching
+or cross-block merging. The model assumes read broadcast and masked word stores;
+overlapping writes conservatively remain scalar. Ties prefer AoS in descriptor,
+adjacency, then record order. This optimizes estimated word traffic, not measured
+execution time. The current hardware uses byte transactions.
+
+Profile a graph snapshot exported with `str(launch.module)`:
+
+```sh
+python -m inet.profile snapshot.mlir runs/aos --layout aos --rtl /path/to/tiny-gpu --vcd
+python -m inet.profile snapshot.mlir runs/soa --layout soa --rtl /path/to/tiny-gpu --vcd
+gtkwave runs/soa/execution.vcd runs/soa/execution.gtkw
+```
+
+Omit `--rtl` for emulator-only output. Each run writes `profile.json` and
+`provenance.json`. Emulator groups contain PC, block, active lane addresses,
+table, direction, pattern, repeated read addresses and estimated word count.
+The functional emulator has no cycle model. RTL events count external data
+handshakes and include cycle (positive edges starting at 1, including reset),
+channel, byte address, direction and value. Program fetches are excluded.
+Launch cycles count positive edges after start through completion. Ports are
+always ready in this testbench. Optional waves expose per-core scheduling,
+per-lane LSU requests and addresses, external channels and completion.
+
+At upstream revision `02b6c2c`, the scheduler selects the last lane's next PC.
+A launch of five threads timed out on RTL with its last block partially active.
+Use complete four-thread blocks for RTL comparisons. The emulator tests cover
+partial blocks and the full 25-pair ABI capacity.

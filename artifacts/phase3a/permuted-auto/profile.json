@@ -1,0 +1,911 @@
+{
+  "layout": [
+    "soa",
+    "soa",
+    "soa"
+  ],
+  "threads": 8,
+  "words": 27,
+  "emulator": {
+    "byte_transactions": {
+      "read": 48,
+      "write": 32
+    },
+    "lane_groups": [
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 4,
+        "table": "descriptors",
+        "indirect": false,
+        "direction": "read",
+        "addresses": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 7,
+        "table": "descriptors",
+        "indirect": false,
+        "direction": "read",
+        "addresses": [
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "pattern": "irregular",
+        "predicted_words": 2,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 8,
+        "table": "adjacency",
+        "indirect": true,
+        "direction": "read",
+        "addresses": [
+          16,
+          23,
+          18,
+          20
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 9,
+        "table": "records",
+        "indirect": false,
+        "direction": "write",
+        "addresses": [
+          48,
+          49,
+          50,
+          51
+        ]
+      },
+      {
+        "pattern": "irregular",
+        "predicted_words": 2,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 12,
+        "table": "adjacency",
+        "indirect": true,
+        "direction": "read",
+        "addresses": [
+          40,
+          47,
+          42,
+          44
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 15,
+        "table": "records",
+        "indirect": false,
+        "direction": "write",
+        "addresses": [
+          56,
+          57,
+          58,
+          59
+        ]
+      },
+      {
+        "pattern": "irregular",
+        "predicted_words": 2,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 18,
+        "table": "adjacency",
+        "indirect": true,
+        "direction": "read",
+        "addresses": [
+          32,
+          39,
+          34,
+          36
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 21,
+        "table": "records",
+        "indirect": false,
+        "direction": "write",
+        "addresses": [
+          64,
+          65,
+          66,
+          67
+        ]
+      },
+      {
+        "pattern": "irregular",
+        "predicted_words": 2,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 22,
+        "table": "adjacency",
+        "indirect": true,
+        "direction": "read",
+        "addresses": [
+          24,
+          31,
+          26,
+          28
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 0,
+        "pc": 25,
+        "table": "records",
+        "indirect": false,
+        "direction": "write",
+        "addresses": [
+          72,
+          73,
+          74,
+          75
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 1,
+        "pc": 4,
+        "table": "descriptors",
+        "indirect": false,
+        "direction": "read",
+        "addresses": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 1,
+        "pc": 7,
+        "table": "descriptors",
+        "indirect": false,
+        "direction": "read",
+        "addresses": [
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "pattern": "irregular",
+        "predicted_words": 2,
+        "broadcast_addresses": [],
+        "block": 1,
+        "pc": 8,
+        "table": "adjacency",
+        "indirect": true,
+        "direction": "read",
+        "addresses": [
+          21,
+          17,
+          22,
+          19
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 1,
+        "pc": 9,
+        "table": "records",
+        "indirect": false,
+        "direction": "write",
+        "addresses": [
+          52,
+          53,
+          54,
+          55
+        ]
+      },
+      {
+        "pattern": "irregular",
+        "predicted_words": 2,
+        "broadcast_addresses": [],
+        "block": 1,
+        "pc": 12,
+        "table": "adjacency",
+        "indirect": true,
+        "direction": "read",
+        "addresses": [
+          45,
+          41,
+          46,
+          43
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 1,
+        "pc": 15,
+        "table": "records",
+        "indirect": false,
+        "direction": "write",
+        "addresses": [
+          60,
+          61,
+          62,
+          63
+        ]
+      },
+      {
+        "pattern": "irregular",
+        "predicted_words": 2,
+        "broadcast_addresses": [],
+        "block": 1,
+        "pc": 18,
+        "table": "adjacency",
+        "indirect": true,
+        "direction": "read",
+        "addresses": [
+          37,
+          33,
+          38,
+          35
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 1,
+        "pc": 21,
+        "table": "records",
+        "indirect": false,
+        "direction": "write",
+        "addresses": [
+          68,
+          69,
+          70,
+          71
+        ]
+      },
+      {
+        "pattern": "irregular",
+        "predicted_words": 2,
+        "broadcast_addresses": [],
+        "block": 1,
+        "pc": 22,
+        "table": "adjacency",
+        "indirect": true,
+        "direction": "read",
+        "addresses": [
+          29,
+          25,
+          30,
+          27
+        ]
+      },
+      {
+        "pattern": "contiguous",
+        "predicted_words": 1,
+        "broadcast_addresses": [],
+        "block": 1,
+        "pc": 25,
+        "table": "records",
+        "indirect": false,
+        "direction": "write",
+        "addresses": [
+          76,
+          77,
+          78,
+          79
+        ]
+      }
+    ],
+    "predicted_aligned_word_transactions": {
+      "read": 20,
+      "write": 8
+    }
+  },
+  "static_predicted_words": 28,
+  "rtl": {
+    "launch_cycles": 340,
+    "transactions": [
+      {
+        "cycle": 57,
+        "channel": 0,
+        "direction": "read",
+        "address": 0,
+        "value": 16
+      },
+      {
+        "cycle": 57,
+        "channel": 1,
+        "direction": "read",
+        "address": 1,
+        "value": 23
+      },
+      {
+        "cycle": 57,
+        "channel": 2,
+        "direction": "read",
+        "address": 2,
+        "value": 18
+      },
+      {
+        "cycle": 57,
+        "channel": 3,
+        "direction": "read",
+        "address": 3,
+        "value": 20
+      },
+      {
+        "cycle": 63,
+        "channel": 0,
+        "direction": "read",
+        "address": 4,
+        "value": 21
+      },
+      {
+        "cycle": 63,
+        "channel": 1,
+        "direction": "read",
+        "address": 5,
+        "value": 17
+      },
+      {
+        "cycle": 63,
+        "channel": 2,
+        "direction": "read",
+        "address": 6,
+        "value": 22
+      },
+      {
+        "cycle": 63,
+        "channel": 3,
+        "direction": "read",
+        "address": 7,
+        "value": 19
+      },
+      {
+        "cycle": 93,
+        "channel": 0,
+        "direction": "read",
+        "address": 8,
+        "value": 24
+      },
+      {
+        "cycle": 93,
+        "channel": 1,
+        "direction": "read",
+        "address": 9,
+        "value": 31
+      },
+      {
+        "cycle": 93,
+        "channel": 2,
+        "direction": "read",
+        "address": 10,
+        "value": 26
+      },
+      {
+        "cycle": 93,
+        "channel": 3,
+        "direction": "read",
+        "address": 11,
+        "value": 28
+      },
+      {
+        "cycle": 99,
+        "channel": 0,
+        "direction": "read",
+        "address": 12,
+        "value": 29
+      },
+      {
+        "cycle": 99,
+        "channel": 1,
+        "direction": "read",
+        "address": 13,
+        "value": 25
+      },
+      {
+        "cycle": 99,
+        "channel": 2,
+        "direction": "read",
+        "address": 14,
+        "value": 30
+      },
+      {
+        "cycle": 99,
+        "channel": 3,
+        "direction": "read",
+        "address": 15,
+        "value": 27
+      },
+      {
+        "cycle": 109,
+        "channel": 0,
+        "direction": "read",
+        "address": 16,
+        "value": 3
+      },
+      {
+        "cycle": 109,
+        "channel": 1,
+        "direction": "read",
+        "address": 23,
+        "value": 31
+      },
+      {
+        "cycle": 109,
+        "channel": 2,
+        "direction": "read",
+        "address": 18,
+        "value": 11
+      },
+      {
+        "cycle": 109,
+        "channel": 3,
+        "direction": "read",
+        "address": 20,
+        "value": 19
+      },
+      {
+        "cycle": 115,
+        "channel": 0,
+        "direction": "read",
+        "address": 21,
+        "value": 23
+      },
+      {
+        "cycle": 115,
+        "channel": 1,
+        "direction": "read",
+        "address": 17,
+        "value": 7
+      },
+      {
+        "cycle": 115,
+        "channel": 2,
+        "direction": "read",
+        "address": 22,
+        "value": 27
+      },
+      {
+        "cycle": 115,
+        "channel": 3,
+        "direction": "read",
+        "address": 19,
+        "value": 15
+      },
+      {
+        "cycle": 125,
+        "channel": 0,
+        "direction": "write",
+        "address": 48,
+        "value": 3
+      },
+      {
+        "cycle": 125,
+        "channel": 1,
+        "direction": "write",
+        "address": 49,
+        "value": 31
+      },
+      {
+        "cycle": 125,
+        "channel": 2,
+        "direction": "write",
+        "address": 50,
+        "value": 11
+      },
+      {
+        "cycle": 125,
+        "channel": 3,
+        "direction": "write",
+        "address": 51,
+        "value": 19
+      },
+      {
+        "cycle": 131,
+        "channel": 0,
+        "direction": "write",
+        "address": 52,
+        "value": 23
+      },
+      {
+        "cycle": 131,
+        "channel": 1,
+        "direction": "write",
+        "address": 53,
+        "value": 7
+      },
+      {
+        "cycle": 131,
+        "channel": 2,
+        "direction": "write",
+        "address": 54,
+        "value": 27
+      },
+      {
+        "cycle": 131,
+        "channel": 3,
+        "direction": "write",
+        "address": 55,
+        "value": 15
+      },
+      {
+        "cycle": 161,
+        "channel": 0,
+        "direction": "read",
+        "address": 40,
+        "value": 6
+      },
+      {
+        "cycle": 161,
+        "channel": 1,
+        "direction": "read",
+        "address": 47,
+        "value": 2
+      },
+      {
+        "cycle": 161,
+        "channel": 2,
+        "direction": "read",
+        "address": 42,
+        "value": 14
+      },
+      {
+        "cycle": 161,
+        "channel": 3,
+        "direction": "read",
+        "address": 44,
+        "value": 22
+      },
+      {
+        "cycle": 167,
+        "channel": 0,
+        "direction": "read",
+        "address": 45,
+        "value": 26
+      },
+      {
+        "cycle": 167,
+        "channel": 1,
+        "direction": "read",
+        "address": 41,
+        "value": 10
+      },
+      {
+        "cycle": 167,
+        "channel": 2,
+        "direction": "read",
+        "address": 46,
+        "value": 30
+      },
+      {
+        "cycle": 167,
+        "channel": 3,
+        "direction": "read",
+        "address": 43,
+        "value": 18
+      },
+      {
+        "cycle": 197,
+        "channel": 0,
+        "direction": "write",
+        "address": 56,
+        "value": 6
+      },
+      {
+        "cycle": 197,
+        "channel": 1,
+        "direction": "write",
+        "address": 57,
+        "value": 2
+      },
+      {
+        "cycle": 197,
+        "channel": 2,
+        "direction": "write",
+        "address": 58,
+        "value": 14
+      },
+      {
+        "cycle": 197,
+        "channel": 3,
+        "direction": "write",
+        "address": 59,
+        "value": 22
+      },
+      {
+        "cycle": 203,
+        "channel": 0,
+        "direction": "write",
+        "address": 60,
+        "value": 26
+      },
+      {
+        "cycle": 203,
+        "channel": 1,
+        "direction": "write",
+        "address": 61,
+        "value": 10
+      },
+      {
+        "cycle": 203,
+        "channel": 2,
+        "direction": "write",
+        "address": 62,
+        "value": 30
+      },
+      {
+        "cycle": 203,
+        "channel": 3,
+        "direction": "write",
+        "address": 63,
+        "value": 18
+      },
+      {
+        "cycle": 233,
+        "channel": 0,
+        "direction": "read",
+        "address": 32,
+        "value": 4
+      },
+      {
+        "cycle": 233,
+        "channel": 1,
+        "direction": "read",
+        "address": 39,
+        "value": 0
+      },
+      {
+        "cycle": 233,
+        "channel": 2,
+        "direction": "read",
+        "address": 34,
+        "value": 12
+      },
+      {
+        "cycle": 233,
+        "channel": 3,
+        "direction": "read",
+        "address": 36,
+        "value": 20
+      },
+      {
+        "cycle": 239,
+        "channel": 0,
+        "direction": "read",
+        "address": 37,
+        "value": 24
+      },
+      {
+        "cycle": 239,
+        "channel": 1,
+        "direction": "read",
+        "address": 33,
+        "value": 8
+      },
+      {
+        "cycle": 239,
+        "channel": 2,
+        "direction": "read",
+        "address": 38,
+        "value": 28
+      },
+      {
+        "cycle": 239,
+        "channel": 3,
+        "direction": "read",
+        "address": 35,
+        "value": 16
+      },
+      {
+        "cycle": 269,
+        "channel": 0,
+        "direction": "write",
+        "address": 64,
+        "value": 4
+      },
+      {
+        "cycle": 269,
+        "channel": 1,
+        "direction": "write",
+        "address": 65,
+        "value": 0
+      },
+      {
+        "cycle": 269,
+        "channel": 2,
+        "direction": "write",
+        "address": 66,
+        "value": 12
+      },
+      {
+        "cycle": 269,
+        "channel": 3,
+        "direction": "write",
+        "address": 67,
+        "value": 20
+      },
+      {
+        "cycle": 275,
+        "channel": 0,
+        "direction": "write",
+        "address": 68,
+        "value": 24
+      },
+      {
+        "cycle": 275,
+        "channel": 1,
+        "direction": "write",
+        "address": 69,
+        "value": 8
+      },
+      {
+        "cycle": 275,
+        "channel": 2,
+        "direction": "write",
+        "address": 70,
+        "value": 28
+      },
+      {
+        "cycle": 275,
+        "channel": 3,
+        "direction": "write",
+        "address": 71,
+        "value": 16
+      },
+      {
+        "cycle": 285,
+        "channel": 0,
+        "direction": "read",
+        "address": 24,
+        "value": 5
+      },
+      {
+        "cycle": 285,
+        "channel": 1,
+        "direction": "read",
+        "address": 31,
+        "value": 1
+      },
+      {
+        "cycle": 285,
+        "channel": 2,
+        "direction": "read",
+        "address": 26,
+        "value": 13
+      },
+      {
+        "cycle": 285,
+        "channel": 3,
+        "direction": "read",
+        "address": 28,
+        "value": 21
+      },
+      {
+        "cycle": 291,
+        "channel": 0,
+        "direction": "read",
+        "address": 29,
+        "value": 25
+      },
+      {
+        "cycle": 291,
+        "channel": 1,
+        "direction": "read",
+        "address": 25,
+        "value": 9
+      },
+      {
+        "cycle": 291,
+        "channel": 2,
+        "direction": "read",
+        "address": 30,
+        "value": 29
+      },
+      {
+        "cycle": 291,
+        "channel": 3,
+        "direction": "read",
+        "address": 27,
+        "value": 17
+      },
+      {
+        "cycle": 321,
+        "channel": 0,
+        "direction": "write",
+        "address": 72,
+        "value": 5
+      },
+      {
+        "cycle": 321,
+        "channel": 1,
+        "direction": "write",
+        "address": 73,
+        "value": 1
+      },
+      {
+        "cycle": 321,
+        "channel": 2,
+        "direction": "write",
+        "address": 74,
+        "value": 13
+      },
+      {
+        "cycle": 321,
+        "channel": 3,
+        "direction": "write",
+        "address": 75,
+        "value": 21
+      },
+      {
+        "cycle": 327,
+        "channel": 0,
+        "direction": "write",
+        "address": 76,
+        "value": 25
+      },
+      {
+        "cycle": 327,
+        "channel": 1,
+        "direction": "write",
+        "address": 77,
+        "value": 9
+      },
+      {
+        "cycle": 327,
+        "channel": 2,
+        "direction": "write",
+        "address": 78,
+        "value": 29
+      },
+      {
+        "cycle": 327,
+        "channel": 3,
+        "direction": "write",
+        "address": 79,
+        "value": 17
+      }
+    ],
+    "byte_transactions": {
+      "read": 48,
+      "write": 32
+    }
+  }
+}

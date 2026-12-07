@@ -1,0 +1,18 @@
+[dumpfile] "execution.vcd"
+@28
+inet_tb.clk
+inet_tb.start
+inet_tb.done
+inet_tb.core_start[1:0]
+inet_tb.core_done[1:0]
+inet_tb.core_blocks[15:0]
+inet_tb.lane_reads[7:0]
+inet_tb.lane_writes[7:0]
+inet_tb.lane_read_addresses[63:0]
+inet_tb.lane_write_addresses[63:0]
+inet_tb.read_valid[3:0]
+inet_tb.write_valid[3:0]
+inet_tb.read_addr[31:0]
+inet_tb.write_addr[31:0]
+inet_tb.read_data[31:0]
+inet_tb.write_data[31:0]
