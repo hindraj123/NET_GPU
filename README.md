@@ -97,3 +97,22 @@ from 2,215 to 2,176 flip-flops. FPGA timing remains unmeasured.
 [Benchmark CSV](artifacts/microarchitecture/benchmarks.csv) ·
 [Hardware/compiler comparison](artifacts/microarchitecture/hardware-compiler.png) ·
 [ZC702 interface requirements](rtl/microarchitecture/ZC702.md)
+
+### ZC702 FPGA shell
+
+The FPGA deployment shell now contains synthesizable synchronous 256×16
+instruction BRAM, 64×32 byte-write-enabled data BRAM, and an AXI4-Lite control
+slave with independent AW/W capture, held responses, launch/status registers,
+program upload, data upload and readback windows. The selected architecture is
+the `direct_skip` scheduler plus the word coalescer; the prefetch and local-BRAM
+variants remain comparison configurations.
+
+The shell testbench passes with Icarus and covers synchronous instruction
+readback, masked data writes, and host/GPU ownership exclusion. It does not yet
+instantiate the full upstream `gpu.sv`: the required upstream checkout is not
+available in this workspace. Vivado is also not installed, so synthesis,
+implementation, timing closure, bitstream generation and physical ZC702
+execution remain unverified. The AXI register map and integration contract are
+documented in [the FPGA README](rtl/fpga/README.md), with a Tcl project
+skeleton in `scripts/vivado_zc702.tcl` and a freestanding ARM host API in
+`sw/zc702/`.
