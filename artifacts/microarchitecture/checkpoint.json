@@ -1,0 +1,18 @@
+{
+  "head": "20523855e89b13b17c9798118731e2b995a6b1d6",
+  "contents": "Tracked worktree patch plus every nonignored untracked file before this phase",
+  "files": {
+    "baseline.HEAD": {
+      "sha256": "f04e1e61dba473e586832395e3ddbf93a9c8066c0fdeb813bc1bb6dbc3c78741",
+      "bytes": 41
+    },
+    "baseline.patch": {
+      "sha256": "8d47626288171f3a1619bd685a782dc76bd0ecfe68384cb3df3c60a6be3ed60d",
+      "bytes": 2191
+    },
+    "baseline-untracked.tar.gz": {
+      "sha256": "6f5c4e86b979f47788863f1608b72baba70166afc5a7adf5ed58cd0bb10b6382",
+      "bytes": 191971
+    }
+  }
+}

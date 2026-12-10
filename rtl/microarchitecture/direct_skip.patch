@@ -1,0 +1,49 @@
+diff --git a/src/gpu.sv b/src/gpu.sv
+index e3d8fcd..4ac5fed 100644
+--- a/src/gpu.sv
++++ b/src/gpu.sv
+@@ -113,4 +113,4 @@ module gpu #(
+ 
+-    // Program Memory Controller
+-    controller #(
++
++    program_arbiter #(
+         .ADDR_BITS(PROGRAM_MEM_ADDR_BITS),
+@@ -118,8 +118,5 @@ module gpu #(
+         .NUM_CONSUMERS(NUM_FETCHERS),
+-        .NUM_CHANNELS(PROGRAM_MEM_NUM_CHANNELS),
+-        .WRITE_ENABLE(0)
++        .BROADCAST(0)
+     ) program_memory_controller (
+-        .clk(clk),
+-        .reset(reset),
+-
++        .clk(clk), .reset(reset),
+         .consumer_read_valid(fetcher_read_valid),
+@@ -128,3 +125,2 @@ module gpu #(
+         .consumer_read_data(fetcher_read_data),
+-
+         .mem_read_valid(program_mem_read_valid),
+@@ -132,3 +128,3 @@ module gpu #(
+         .mem_read_ready(program_mem_read_ready),
+-        .mem_read_data(program_mem_read_data),
++        .mem_read_data(program_mem_read_data)
+     );
+diff --git a/src/scheduler.sv b/src/scheduler.sv
+index 6838f91..1f67aba 100644
+--- a/src/scheduler.sv
++++ b/src/scheduler.sv
+@@ -73,4 +73,6 @@ module scheduler #(
+                 REQUEST: begin 
+-                    // Request is synchronous so we move on after one cycle
+-                    core_state <= WAIT;
++                    // Register operands are available after REQUEST. Only loads
++                    // and stores need the LSU wait phase.
++                    core_state <= (decoded_mem_read_enable || decoded_mem_write_enable)
++                                  ? WAIT : EXECUTE;
+                 end
+@@ -103,3 +105,3 @@ module scheduler #(
+                         // TODO: Branch divergence. For now assume all next_pc converge
+-                        current_pc <= next_pc[THREADS_PER_BLOCK-1];
++                        current_pc <= next_pc[0];
+ 

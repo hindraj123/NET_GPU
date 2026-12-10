@@ -1,0 +1,6466 @@
+[
+  {
+    "architecture": "baseline",
+    "name": "arithmetic",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 116,
+    "prediction": 110.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "arithmetic",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 122,
+    "prediction": 113.0,
+    "error": -9.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "arithmetic",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 119,
+    "prediction": 113.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "arithmetic",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 114,
+    "prediction": 110.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "arithmetic",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 118,
+    "prediction": 113.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "arithmetic",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 119,
+    "prediction": 113.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "arithmetic",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 116,
+    "prediction": 110.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "arithmetic",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 122,
+    "prediction": 113.0,
+    "error": -9.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "arithmetic",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 119,
+    "prediction": 113.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "arithmetic",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 114,
+    "prediction": 110.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "arithmetic",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 118,
+    "prediction": 113.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "arithmetic",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 119,
+    "prediction": 113.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "vector",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 138,
+    "prediction": 132.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "vector",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 153,
+    "prediction": 141.0,
+    "error": -12.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "vector",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 147,
+    "prediction": 141.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "vector",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 136,
+    "prediction": 132.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "vector",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 146,
+    "prediction": 141.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "vector",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 147,
+    "prediction": 141.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "vector",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 138,
+    "prediction": 132.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "vector",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 153,
+    "prediction": 141.0,
+    "error": -12.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "vector",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 147,
+    "prediction": 141.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "vector",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 136,
+    "prediction": 132.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "vector",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 146,
+    "prediction": 141.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "vector",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 147,
+    "prediction": 141.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "calibration",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 334,
+    "prediction": 334.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "calibration",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 364,
+    "prediction": 364.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "calibration",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 385,
+    "prediction": 364.0,
+    "error": -21.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered",
+    "compiler": "before",
+    "port": "word",
+    "set": "calibration",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 334,
+    "prediction": 346.0,
+    "error": 12.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered",
+    "compiler": "before",
+    "port": "word",
+    "set": "calibration",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 364,
+    "prediction": 394.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered",
+    "compiler": "before",
+    "port": "word",
+    "set": "calibration",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 385,
+    "prediction": 394.0,
+    "error": 9.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 334,
+    "prediction": 334.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 364,
+    "prediction": 364.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 385,
+    "prediction": 364.0,
+    "error": -21.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 334,
+    "prediction": 346.0,
+    "error": 12.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 364,
+    "prediction": 394.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 385,
+    "prediction": 394.0,
+    "error": 9.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered_aos",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 374,
+    "prediction": 374.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered_aos",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 404,
+    "prediction": 404.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered_aos",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 427,
+    "prediction": 404.0,
+    "error": -23.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered_aos",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 410,
+    "prediction": 414.0,
+    "error": 4.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered_aos",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 494,
+    "prediction": 504.0,
+    "error": 10.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered_aos",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 553,
+    "prediction": 504.0,
+    "error": -49.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered_aos",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 334,
+    "prediction": 334.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered_aos",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 364,
+    "prediction": 364.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered_aos",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 385,
+    "prediction": 364.0,
+    "error": -21.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered_aos",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 334,
+    "prediction": 346.0,
+    "error": 12.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered_aos",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 364,
+    "prediction": 394.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "ordered_aos",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 385,
+    "prediction": 394.0,
+    "error": 9.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "permuted",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 340,
+    "prediction": 334.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "permuted",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 391,
+    "prediction": 364.0,
+    "error": -27.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "permuted",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 392,
+    "prediction": 364.0,
+    "error": -28.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "permuted",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 346,
+    "prediction": 346.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "permuted",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 398,
+    "prediction": 394.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "permuted",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 427,
+    "prediction": 394.0,
+    "error": -33.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "permuted",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 340,
+    "prediction": 334.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "permuted",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 391,
+    "prediction": 364.0,
+    "error": -27.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "permuted",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 392,
+    "prediction": 364.0,
+    "error": -28.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "permuted",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 338,
+    "prediction": 346.0,
+    "error": 8.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "permuted",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 369,
+    "prediction": 394.0,
+    "error": 25.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "permuted",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 392,
+    "prediction": 394.0,
+    "error": 2.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "partial",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 380,
+    "prediction": 374.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "partial",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 431,
+    "prediction": 404.0,
+    "error": -27.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "partial",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 434,
+    "prediction": 404.0,
+    "error": -30.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "partial",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 418,
+    "prediction": 414.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "partial",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 509,
+    "prediction": 504.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "partial",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 574,
+    "prediction": 504.0,
+    "error": -70.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "partial",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 340,
+    "prediction": 334.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "partial",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 391,
+    "prediction": 364.0,
+    "error": -27.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "partial",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 392,
+    "prediction": 364.0,
+    "error": -28.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "partial",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 352,
+    "prediction": 354.0,
+    "error": 2.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "partial",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 404,
+    "prediction": 414.0,
+    "error": 10.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "partial",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 441,
+    "prediction": 414.0,
+    "error": -27.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "matmul",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1021,
+    "prediction": 1016.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "matmul",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1105,
+    "prediction": 1070.0,
+    "error": -35.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "matmul",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1085,
+    "prediction": 1070.0,
+    "error": -15.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "matmul",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1019,
+    "prediction": 1016.0,
+    "error": -3.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "matmul",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1074,
+    "prediction": 1070.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "matmul",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1085,
+    "prediction": 1070.0,
+    "error": -15.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "matmul",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 921,
+    "prediction": 916.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "matmul",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1005,
+    "prediction": 970.0,
+    "error": -35.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "matmul",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1001,
+    "prediction": 970.0,
+    "error": -31.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "matmul",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 919,
+    "prediction": 916.0,
+    "error": -3.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "matmul",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 974,
+    "prediction": 970.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "matmul",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1001,
+    "prediction": 970.0,
+    "error": -31.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 374,
+    "prediction": 374.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 404,
+    "prediction": 404.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 427,
+    "prediction": 404.0,
+    "error": -23.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 467,
+    "prediction": 467.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 510,
+    "prediction": 467.0,
+    "error": -43.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 374,
+    "prediction": 374.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 404,
+    "prediction": 404.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 427,
+    "prediction": 404.0,
+    "error": -23.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 467,
+    "prediction": 467.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 510,
+    "prediction": 467.0,
+    "error": -43.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 334,
+    "prediction": 334.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 364,
+    "prediction": 364.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 385,
+    "prediction": 364.0,
+    "error": -21.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 415,
+    "prediction": 415.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 454,
+    "prediction": 415.0,
+    "error": -39.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 334,
+    "prediction": 334.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 364,
+    "prediction": 364.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 385,
+    "prediction": 364.0,
+    "error": -21.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 415,
+    "prediction": 415.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 454,
+    "prediction": 415.0,
+    "error": -39.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 374,
+    "prediction": 374.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 404,
+    "prediction": 404.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 427,
+    "prediction": 404.0,
+    "error": -23.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 467,
+    "prediction": 467.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 510,
+    "prediction": 467.0,
+    "error": -43.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 402,
+    "prediction": 402.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 474,
+    "prediction": 474.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 525,
+    "prediction": 474.0,
+    "error": -51.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 495,
+    "prediction": 495.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 510,
+    "prediction": 495.0,
+    "error": -15.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 334,
+    "prediction": 334.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 364,
+    "prediction": 364.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 385,
+    "prediction": 364.0,
+    "error": -21.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 415,
+    "prediction": 415.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 454,
+    "prediction": 415.0,
+    "error": -39.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 344,
+    "prediction": 348.0,
+    "error": 4.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 389,
+    "prediction": 399.0,
+    "error": 10.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 420,
+    "prediction": 399.0,
+    "error": -21.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 425,
+    "prediction": 429.0,
+    "error": 4.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 454,
+    "prediction": 429.0,
+    "error": -25.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 747,
+    "prediction": 748.0,
+    "error": 1.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 825,
+    "prediction": 808.0,
+    "error": -17.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 854,
+    "prediction": 808.0,
+    "error": -46.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 953,
+    "prediction": 934.0,
+    "error": -19.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1014,
+    "prediction": 934.0,
+    "error": -80.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 793,
+    "prediction": 788.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 916,
+    "prediction": 908.0,
+    "error": -8.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1001,
+    "prediction": 908.0,
+    "error": -93.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 996,
+    "prediction": 974.0,
+    "error": -22.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1042,
+    "prediction": 974.0,
+    "error": -68.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 667,
+    "prediction": 668.0,
+    "error": 1.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 745,
+    "prediction": 728.0,
+    "error": -17.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 770,
+    "prediction": 728.0,
+    "error": -42.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 845,
+    "prediction": 830.0,
+    "error": -15.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 902,
+    "prediction": 830.0,
+    "error": -72.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 681,
+    "prediction": 688.0,
+    "error": 7.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 762,
+    "prediction": 778.0,
+    "error": 16.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 819,
+    "prediction": 778.0,
+    "error": -41.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 859,
+    "prediction": 850.0,
+    "error": -9.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 902,
+    "prediction": 850.0,
+    "error": -52.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1120,
+    "prediction": 1122.0,
+    "error": 2.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1249,
+    "prediction": 1212.0,
+    "error": -37.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1281,
+    "prediction": 1212.0,
+    "error": -69.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1439,
+    "prediction": 1401.0,
+    "error": -38.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1518,
+    "prediction": 1401.0,
+    "error": -117.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1214,
+    "prediction": 1202.0,
+    "error": -12.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1426,
+    "prediction": 1412.0,
+    "error": -14.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1575,
+    "prediction": 1412.0,
+    "error": -163.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1526,
+    "prediction": 1481.0,
+    "error": -45.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1574,
+    "prediction": 1481.0,
+    "error": -93.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1000,
+    "prediction": 1002.0,
+    "error": 2.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1129,
+    "prediction": 1092.0,
+    "error": -37.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1155,
+    "prediction": 1092.0,
+    "error": -63.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1275,
+    "prediction": 1245.0,
+    "error": -30.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1350,
+    "prediction": 1245.0,
+    "error": -105.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1028,
+    "prediction": 1042.0,
+    "error": 14.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1163,
+    "prediction": 1192.0,
+    "error": 29.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1253,
+    "prediction": 1192.0,
+    "error": -61.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1303,
+    "prediction": 1285.0,
+    "error": -18.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1350,
+    "prediction": 1285.0,
+    "error": -65.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1493,
+    "prediction": 1496.0,
+    "error": 3.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1673,
+    "prediction": 1616.0,
+    "error": -57.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1708,
+    "prediction": 1616.0,
+    "error": -92.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1925,
+    "prediction": 1868.0,
+    "error": -57.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 2022,
+    "prediction": 1868.0,
+    "error": -154.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1635,
+    "prediction": 1616.0,
+    "error": -19.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1945,
+    "prediction": 1916.0,
+    "error": -29.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 2156,
+    "prediction": 1916.0,
+    "error": -240.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 2056,
+    "prediction": 1988.0,
+    "error": -68.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 2106,
+    "prediction": 1988.0,
+    "error": -118.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1333,
+    "prediction": 1336.0,
+    "error": 3.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1513,
+    "prediction": 1456.0,
+    "error": -57.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1540,
+    "prediction": 1456.0,
+    "error": -84.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1705,
+    "prediction": 1660.0,
+    "error": -45.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1798,
+    "prediction": 1660.0,
+    "error": -138.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1375,
+    "prediction": 1396.0,
+    "error": 21.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1564,
+    "prediction": 1606.0,
+    "error": 42.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1694,
+    "prediction": 1606.0,
+    "error": -88.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1747,
+    "prediction": 1720.0,
+    "error": -27.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1798,
+    "prediction": 1720.0,
+    "error": -78.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_matmul",
+    "threads": 6,
+    "layout": null,
+    "shape": [
+      2,
+      3,
+      3
+    ],
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      7,
+      3,
+      1
+    ],
+    "actual": 633,
+    "prediction": 569.0,
+    "error": -64.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_matmul",
+    "threads": 6,
+    "layout": null,
+    "shape": [
+      2,
+      3,
+      3
+    ],
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      7,
+      3,
+      1
+    ],
+    "actual": 647,
+    "prediction": 601.0,
+    "error": -46.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_matmul",
+    "threads": 15,
+    "layout": null,
+    "shape": [
+      3,
+      2,
+      5
+    ],
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      7,
+      3,
+      1
+    ],
+    "actual": 976,
+    "prediction": 882.0,
+    "error": -94.0
+  },
+  {
+    "architecture": "baseline",
+    "name": "heldout_matmul",
+    "threads": 15,
+    "layout": null,
+    "shape": [
+      3,
+      2,
+      5
+    ],
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      7,
+      3,
+      1
+    ],
+    "actual": 1004,
+    "prediction": 930.0,
+    "error": -74.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "arithmetic",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 87,
+    "prediction": 81.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "arithmetic",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 93,
+    "prediction": 84.0,
+    "error": -9.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "arithmetic",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 88,
+    "prediction": 84.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "arithmetic",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 83,
+    "prediction": 81.0,
+    "error": -2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "arithmetic",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 89,
+    "prediction": 84.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "arithmetic",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 88,
+    "prediction": 84.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "arithmetic",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 87,
+    "prediction": 81.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "arithmetic",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 93,
+    "prediction": 84.0,
+    "error": -9.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "arithmetic",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 88,
+    "prediction": 84.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "arithmetic",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 83,
+    "prediction": 81.0,
+    "error": -2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "arithmetic",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 89,
+    "prediction": 84.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "arithmetic",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 88,
+    "prediction": 84.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "vector",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 108,
+    "prediction": 102.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "vector",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 121,
+    "prediction": 111.0,
+    "error": -10.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "vector",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 116,
+    "prediction": 111.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "vector",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 104,
+    "prediction": 102.0,
+    "error": -2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "vector",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 116,
+    "prediction": 111.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "vector",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 116,
+    "prediction": 111.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "vector",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 108,
+    "prediction": 102.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "vector",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 121,
+    "prediction": 111.0,
+    "error": -10.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "vector",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 116,
+    "prediction": 111.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "vector",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 104,
+    "prediction": 102.0,
+    "error": -2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "vector",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 116,
+    "prediction": 111.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "vector",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 116,
+    "prediction": 111.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "calibration",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 263.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "calibration",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 293,
+    "prediction": 293.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "calibration",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 293.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered",
+    "compiler": "before",
+    "port": "word",
+    "set": "calibration",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 275.0,
+    "error": 12.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered",
+    "compiler": "before",
+    "port": "word",
+    "set": "calibration",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 293,
+    "prediction": 323.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered",
+    "compiler": "before",
+    "port": "word",
+    "set": "calibration",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 323.0,
+    "error": 60.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 263.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 293,
+    "prediction": 293.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 293.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 275.0,
+    "error": 12.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 293,
+    "prediction": 323.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 323.0,
+    "error": 60.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered_aos",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 291,
+    "prediction": 291.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered_aos",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 321,
+    "prediction": 321.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered_aos",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 291,
+    "prediction": 321.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered_aos",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 327,
+    "prediction": 331.0,
+    "error": 4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered_aos",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 411,
+    "prediction": 421.0,
+    "error": 10.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered_aos",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 417,
+    "prediction": 421.0,
+    "error": 4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered_aos",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 263.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered_aos",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 293,
+    "prediction": 293.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered_aos",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 293.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered_aos",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 275.0,
+    "error": 12.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered_aos",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 293,
+    "prediction": 323.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "ordered_aos",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 323.0,
+    "error": 60.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "permuted",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 269,
+    "prediction": 263.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "permuted",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 305,
+    "prediction": 293.0,
+    "error": -12.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "permuted",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 312,
+    "prediction": 293.0,
+    "error": -19.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "permuted",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 275,
+    "prediction": 275.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "permuted",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 323,
+    "prediction": 323.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "permuted",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 354,
+    "prediction": 323.0,
+    "error": -31.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "permuted",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 269,
+    "prediction": 263.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "permuted",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 305,
+    "prediction": 293.0,
+    "error": -12.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "permuted",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 312,
+    "prediction": 293.0,
+    "error": -19.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "permuted",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 265,
+    "prediction": 275.0,
+    "error": 10.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "permuted",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 298,
+    "prediction": 323.0,
+    "error": 25.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "permuted",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 312,
+    "prediction": 323.0,
+    "error": 11.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "partial",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 297,
+    "prediction": 291.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "partial",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 332,
+    "prediction": 321.0,
+    "error": -11.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "partial",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 340,
+    "prediction": 321.0,
+    "error": -19.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "partial",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 333,
+    "prediction": 331.0,
+    "error": -2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "partial",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 426,
+    "prediction": 421.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "partial",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 438,
+    "prediction": 421.0,
+    "error": -17.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "partial",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 269,
+    "prediction": 263.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "partial",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 304,
+    "prediction": 293.0,
+    "error": -11.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "partial",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 312,
+    "prediction": 293.0,
+    "error": -19.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "partial",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 279,
+    "prediction": 283.0,
+    "error": 4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "partial",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 333,
+    "prediction": 343.0,
+    "error": 10.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "partial",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 340,
+    "prediction": 343.0,
+    "error": 3.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "matmul",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 769,
+    "prediction": 764.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "matmul",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 834,
+    "prediction": 818.0,
+    "error": -16.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "matmul",
+    "compiler": "before",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 830,
+    "prediction": 818.0,
+    "error": -12.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "matmul",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 765,
+    "prediction": 764.0,
+    "error": -1.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "matmul",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 822,
+    "prediction": 818.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "matmul",
+    "compiler": "before",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 830,
+    "prediction": 818.0,
+    "error": -12.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "matmul",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 699,
+    "prediction": 694.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "matmul",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 764,
+    "prediction": 748.0,
+    "error": -16.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "matmul",
+    "compiler": "after",
+    "port": "scalar",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 760,
+    "prediction": 748.0,
+    "error": -12.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "matmul",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 695,
+    "prediction": 694.0,
+    "error": -1.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "matmul",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 752,
+    "prediction": 748.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "matmul",
+    "compiler": "after",
+    "port": "word",
+    "set": "suite",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 760,
+    "prediction": 748.0,
+    "error": -12.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 291,
+    "prediction": 291.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 321,
+    "prediction": 321.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 291,
+    "prediction": 321.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 384,
+    "prediction": 384.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 291,
+    "prediction": 384.0,
+    "error": 93.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 291,
+    "prediction": 291.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 321,
+    "prediction": 321.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 291,
+    "prediction": 321.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 384,
+    "prediction": 384.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 291,
+    "prediction": 384.0,
+    "error": 93.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 263.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 293,
+    "prediction": 293.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 293.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 344,
+    "prediction": 344.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 263,
+    "prediction": 344.0,
+    "error": 81.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 263.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 293,
+    "prediction": 293.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 293.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 344,
+    "prediction": 344.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 1,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 263,
+    "prediction": 344.0,
+    "error": 81.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 291,
+    "prediction": 291.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 321,
+    "prediction": 321.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 291,
+    "prediction": 321.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 384,
+    "prediction": 384.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 291,
+    "prediction": 384.0,
+    "error": 93.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 319,
+    "prediction": 319.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 391,
+    "prediction": 391.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 389,
+    "prediction": 391.0,
+    "error": 2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 412,
+    "prediction": 412.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 361,
+    "prediction": 412.0,
+    "error": 51.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 263.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 293,
+    "prediction": 293.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 263,
+    "prediction": 293.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 344,
+    "prediction": 344.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 263,
+    "prediction": 344.0,
+    "error": 81.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 273,
+    "prediction": 277.0,
+    "error": 4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 318,
+    "prediction": 328.0,
+    "error": 10.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 298,
+    "prediction": 328.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 354,
+    "prediction": 358.0,
+    "error": 4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 3,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 298,
+    "prediction": 358.0,
+    "error": 60.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 581,
+    "prediction": 582.0,
+    "error": 1.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 644,
+    "prediction": 642.0,
+    "error": -2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 599,
+    "prediction": 642.0,
+    "error": 43.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 767,
+    "prediction": 768.0,
+    "error": 1.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 725,
+    "prediction": 768.0,
+    "error": 43.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 621,
+    "prediction": 622.0,
+    "error": 1.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 748,
+    "prediction": 742.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 760,
+    "prediction": 742.0,
+    "error": -18.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 813,
+    "prediction": 808.0,
+    "error": -5.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 767,
+    "prediction": 808.0,
+    "error": 41.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 525,
+    "prediction": 526.0,
+    "error": 1.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 588,
+    "prediction": 586.0,
+    "error": -2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 543,
+    "prediction": 586.0,
+    "error": 43.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 687,
+    "prediction": 688.0,
+    "error": 1.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 641,
+    "prediction": 688.0,
+    "error": 47.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 539,
+    "prediction": 546.0,
+    "error": 7.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 620,
+    "prediction": 636.0,
+    "error": 16.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 613,
+    "prediction": 636.0,
+    "error": 23.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 701,
+    "prediction": 708.0,
+    "error": 7.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 9,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 662,
+    "prediction": 708.0,
+    "error": 46.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 871,
+    "prediction": 873.0,
+    "error": 2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 967,
+    "prediction": 963.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 914,
+    "prediction": 963.0,
+    "error": 49.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1150,
+    "prediction": 1152.0,
+    "error": 2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1152,
+    "prediction": 1152.0,
+    "error": 0.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 951,
+    "prediction": 953.0,
+    "error": 2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1172,
+    "prediction": 1163.0,
+    "error": -9.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1236,
+    "prediction": 1163.0,
+    "error": -73.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1244,
+    "prediction": 1232.0,
+    "error": -12.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1229,
+    "prediction": 1232.0,
+    "error": 3.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 787,
+    "prediction": 789.0,
+    "error": 2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 883,
+    "prediction": 879.0,
+    "error": -4.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 830,
+    "prediction": 879.0,
+    "error": 49.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1030,
+    "prediction": 1032.0,
+    "error": 2.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1005,
+    "prediction": 1032.0,
+    "error": 27.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 815,
+    "prediction": 829.0,
+    "error": 14.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 947,
+    "prediction": 979.0,
+    "error": 32.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 942,
+    "prediction": 979.0,
+    "error": 37.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1058,
+    "prediction": 1072.0,
+    "error": 14.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 17,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1082,
+    "prediction": 1072.0,
+    "error": -10.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1161,
+    "prediction": 1164.0,
+    "error": 3.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1290,
+    "prediction": 1284.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1222,
+    "prediction": 1284.0,
+    "error": 62.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1533,
+    "prediction": 1536.0,
+    "error": 3.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1565,
+    "prediction": 1536.0,
+    "error": -29.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1281,
+    "prediction": 1284.0,
+    "error": 3.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1602,
+    "prediction": 1584.0,
+    "error": -18.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1712,
+    "prediction": 1584.0,
+    "error": -128.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1675,
+    "prediction": 1656.0,
+    "error": -19.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "aos",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1691,
+    "prediction": 1656.0,
+    "error": -35.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1049,
+    "prediction": 1052.0,
+    "error": 3.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1178,
+    "prediction": 1172.0,
+    "error": -6.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1117,
+    "prediction": 1172.0,
+    "error": 55.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1373,
+    "prediction": 1376.0,
+    "error": 3.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1355,
+    "prediction": 1376.0,
+    "error": 21.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "actual": 1091,
+    "prediction": 1112.0,
+    "error": 21.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      1,
+      0,
+      1
+    ],
+    "actual": 1274,
+    "prediction": 1322.0,
+    "error": 48.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "actual": 1292,
+    "prediction": 1322.0,
+    "error": 30.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      3,
+      1
+    ],
+    "actual": 1415,
+    "prediction": 1436.0,
+    "error": 21.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_graph",
+    "threads": 25,
+    "layout": "soa",
+    "shape": null,
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      0,
+      1,
+      0,
+      7
+    ],
+    "actual": 1488,
+    "prediction": 1436.0,
+    "error": -52.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_matmul",
+    "threads": 6,
+    "layout": null,
+    "shape": [
+      2,
+      3,
+      3
+    ],
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      7,
+      3,
+      1
+    ],
+    "actual": 497,
+    "prediction": 465.0,
+    "error": -32.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_matmul",
+    "threads": 6,
+    "layout": null,
+    "shape": [
+      2,
+      3,
+      3
+    ],
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      7,
+      3,
+      1
+    ],
+    "actual": 504,
+    "prediction": 497.0,
+    "error": -7.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_matmul",
+    "threads": 15,
+    "layout": null,
+    "shape": [
+      3,
+      2,
+      5
+    ],
+    "port": "scalar",
+    "set": "heldout",
+    "timing": [
+      3,
+      7,
+      3,
+      1
+    ],
+    "actual": 756,
+    "prediction": 718.0,
+    "error": -38.0
+  },
+  {
+    "architecture": "direct_skip",
+    "name": "heldout_matmul",
+    "threads": 15,
+    "layout": null,
+    "shape": [
+      3,
+      2,
+      5
+    ],
+    "port": "word",
+    "set": "heldout",
+    "timing": [
+      3,
+      7,
+      3,
+      1
+    ],
+    "actual": 763,
+    "prediction": 766.0,
+    "error": 3.0
+  }
+]

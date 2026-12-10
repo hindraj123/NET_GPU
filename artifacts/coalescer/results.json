@@ -1,0 +1,92 @@
+{
+  "upstream": "02b6c2ce223f606051a6d3a35ca942fbb1dffde2",
+  "ordered_scalar": {
+    "cycles": 334,
+    "reads": 24,
+    "writes": 16,
+    "bus_bytes": 40,
+    "enabled_store_bytes": 16,
+    "memory_bytes_verified": 256
+  },
+  "ordered": {
+    "cycles": 334,
+    "reads": 6,
+    "writes": 4,
+    "bus_bytes": 40,
+    "enabled_store_bytes": 16,
+    "memory_bytes_verified": 256
+  },
+  "permuted": {
+    "cycles": 346,
+    "reads": 20,
+    "writes": 8,
+    "bus_bytes": 112,
+    "enabled_store_bytes": 32,
+    "memory_bytes_verified": 256
+  },
+  "speedup": 1.0,
+  "stalled_pairs_1": {
+    "cycles": 427,
+    "reads": 6,
+    "writes": 4,
+    "bus_bytes": 40,
+    "enabled_store_bytes": 4,
+    "memory_bytes_verified": 256
+  },
+  "stalled_pairs_2": {
+    "cycles": 455,
+    "reads": 6,
+    "writes": 8,
+    "bus_bytes": 56,
+    "enabled_store_bytes": 8,
+    "memory_bytes_verified": 256
+  },
+  "stalled_pairs_3": {
+    "cycles": 525,
+    "reads": 12,
+    "writes": 12,
+    "bus_bytes": 96,
+    "enabled_store_bytes": 12,
+    "memory_bytes_verified": 256
+  },
+  "stalled_pairs_5": {
+    "cycles": 574,
+    "reads": 20,
+    "writes": 20,
+    "bus_bytes": 160,
+    "enabled_store_bytes": 20,
+    "memory_bytes_verified": 256
+  },
+  "stalled_pairs_7": {
+    "cycles": 595,
+    "reads": 26,
+    "writes": 28,
+    "bus_bytes": 216,
+    "enabled_store_bytes": 28,
+    "memory_bytes_verified": 256
+  },
+  "stalled_pairs_8": {
+    "cycles": 623,
+    "reads": 24,
+    "writes": 32,
+    "bus_bytes": 224,
+    "enabled_store_bytes": 32,
+    "memory_bytes_verified": 256
+  },
+  "stalled_pairs_25": {
+    "cycles": 2156,
+    "reads": 90,
+    "writes": 100,
+    "bus_bytes": 760,
+    "enabled_store_bytes": 100,
+    "memory_bytes_verified": 256
+  },
+  "stalled_matmul": {
+    "cycles": 1085,
+    "reads": 32,
+    "writes": 4,
+    "bus_bytes": 144,
+    "enabled_store_bytes": 16,
+    "memory_bytes_verified": 256
+  }
+}

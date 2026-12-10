@@ -1,0 +1,396 @@
+{
+  "accesses": [
+    {
+      "addresses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "affine_mod256": {
+        "bias": 0,
+        "scale": 1
+      },
+      "block": 0,
+      "byte_offsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "contiguous",
+      "pc": 4,
+      "store": false
+    },
+    {
+      "addresses": [
+        4
+      ],
+      "affine_mod256": {
+        "bias": 0,
+        "scale": 1
+      },
+      "block": 1,
+      "byte_offsets": [
+        0
+      ],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "single",
+      "pc": 4,
+      "store": false
+    },
+    {
+      "addresses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "affine_mod256": {
+        "bias": 5,
+        "scale": 1
+      },
+      "block": 0,
+      "byte_offsets": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "max_words": 2,
+      "min_words": 2,
+      "pattern": "contiguous",
+      "pc": 7,
+      "store": false
+    },
+    {
+      "addresses": [
+        9
+      ],
+      "affine_mod256": {
+        "bias": 5,
+        "scale": 1
+      },
+      "block": 1,
+      "byte_offsets": [
+        1
+      ],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "single",
+      "pc": 7,
+      "store": false
+    },
+    {
+      "addresses": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "affine_mod256": null,
+      "block": 0,
+      "byte_offsets": [],
+      "max_words": 4,
+      "min_words": 1,
+      "pattern": "unknown",
+      "pc": 8,
+      "store": false
+    },
+    {
+      "addresses": [
+        null
+      ],
+      "affine_mod256": null,
+      "block": 1,
+      "byte_offsets": [],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "unknown",
+      "pc": 8,
+      "store": false
+    },
+    {
+      "addresses": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "affine_mod256": {
+        "bias": 30,
+        "scale": 1
+      },
+      "block": 0,
+      "byte_offsets": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "max_words": 2,
+      "min_words": 2,
+      "pattern": "contiguous",
+      "pc": 9,
+      "store": true
+    },
+    {
+      "addresses": [
+        34
+      ],
+      "affine_mod256": {
+        "bias": 30,
+        "scale": 1
+      },
+      "block": 1,
+      "byte_offsets": [
+        2
+      ],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "single",
+      "pc": 9,
+      "store": true
+    },
+    {
+      "addresses": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "affine_mod256": null,
+      "block": 0,
+      "byte_offsets": [],
+      "max_words": 4,
+      "min_words": 1,
+      "pattern": "unknown",
+      "pc": 12,
+      "store": false
+    },
+    {
+      "addresses": [
+        null
+      ],
+      "affine_mod256": null,
+      "block": 1,
+      "byte_offsets": [],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "unknown",
+      "pc": 12,
+      "store": false
+    },
+    {
+      "addresses": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "affine_mod256": {
+        "bias": 35,
+        "scale": 1
+      },
+      "block": 0,
+      "byte_offsets": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "max_words": 2,
+      "min_words": 2,
+      "pattern": "contiguous",
+      "pc": 15,
+      "store": true
+    },
+    {
+      "addresses": [
+        39
+      ],
+      "affine_mod256": {
+        "bias": 35,
+        "scale": 1
+      },
+      "block": 1,
+      "byte_offsets": [
+        3
+      ],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "single",
+      "pc": 15,
+      "store": true
+    },
+    {
+      "addresses": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "affine_mod256": null,
+      "block": 0,
+      "byte_offsets": [],
+      "max_words": 4,
+      "min_words": 1,
+      "pattern": "unknown",
+      "pc": 18,
+      "store": false
+    },
+    {
+      "addresses": [
+        null
+      ],
+      "affine_mod256": null,
+      "block": 1,
+      "byte_offsets": [],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "unknown",
+      "pc": 18,
+      "store": false
+    },
+    {
+      "addresses": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "affine_mod256": {
+        "bias": 40,
+        "scale": 1
+      },
+      "block": 0,
+      "byte_offsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "contiguous",
+      "pc": 21,
+      "store": true
+    },
+    {
+      "addresses": [
+        44
+      ],
+      "affine_mod256": {
+        "bias": 40,
+        "scale": 1
+      },
+      "block": 1,
+      "byte_offsets": [
+        0
+      ],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "single",
+      "pc": 21,
+      "store": true
+    },
+    {
+      "addresses": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "affine_mod256": null,
+      "block": 0,
+      "byte_offsets": [],
+      "max_words": 4,
+      "min_words": 1,
+      "pattern": "unknown",
+      "pc": 22,
+      "store": false
+    },
+    {
+      "addresses": [
+        null
+      ],
+      "affine_mod256": null,
+      "block": 1,
+      "byte_offsets": [],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "unknown",
+      "pc": 22,
+      "store": false
+    },
+    {
+      "addresses": [
+        45,
+        46,
+        47,
+        48
+      ],
+      "affine_mod256": {
+        "bias": 45,
+        "scale": 1
+      },
+      "block": 0,
+      "byte_offsets": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "max_words": 2,
+      "min_words": 2,
+      "pattern": "contiguous",
+      "pc": 25,
+      "store": true
+    },
+    {
+      "addresses": [
+        49
+      ],
+      "affine_mod256": {
+        "bias": 45,
+        "scale": 1
+      },
+      "block": 1,
+      "byte_offsets": [
+        1
+      ],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "single",
+      "pc": 25,
+      "store": true
+    }
+  ],
+  "instructions": 27,
+  "max_words": 36,
+  "min_words": 24,
+  "registers": 5,
+  "scalar_transactions": 50,
+  "optimization_candidates": {
+    "baseline": {
+      "registers": 5,
+      "rom": 27
+    },
+    "canonicalize": {
+      "registers": 9,
+      "rom": 26
+    },
+    "canonicalize_cse": {
+      "registers": 9,
+      "rom": 26
+    },
+    "rematerialize_constants": {
+      "registers": 5,
+      "rom": 27
+    },
+    "selected": "baseline"
+  }
+}

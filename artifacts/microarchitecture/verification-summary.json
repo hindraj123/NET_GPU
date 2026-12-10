@@ -1,0 +1,50 @@
+{
+  "baseline": {
+    "benchmark_runs": 84,
+    "directed_heldout_runs": 132,
+    "full_ram_bytes_per_run": 256,
+    "padded_layout_runs": 2
+  },
+  "direct": {
+    "benchmark_runs": 84,
+    "directed_heldout_runs": 132,
+    "full_ram_bytes_per_run": 256,
+    "padded_layout_runs": 2
+  },
+  "skip_wait": {
+    "benchmark_runs": 84,
+    "directed_heldout_runs": 132,
+    "full_ram_bytes_per_run": 256,
+    "padded_layout_runs": 2
+  },
+  "direct_skip": {
+    "benchmark_runs": 84,
+    "directed_heldout_runs": 132,
+    "full_ram_bytes_per_run": 256,
+    "padded_layout_runs": 2
+  },
+  "broadcast": {
+    "benchmark_runs": 84,
+    "directed_heldout_runs": 132,
+    "full_ram_bytes_per_run": 256,
+    "padded_layout_runs": 2
+  },
+  "overlap": {
+    "benchmark_runs": 84,
+    "directed_heldout_runs": 132,
+    "full_ram_bytes_per_run": 256,
+    "padded_layout_runs": 2
+  },
+  "prefetch": {
+    "benchmark_runs": 84,
+    "directed_heldout_runs": 132,
+    "full_ram_bytes_per_run": 256,
+    "padded_layout_runs": 2
+  },
+  "local_bram": {
+    "benchmark_runs": 84,
+    "directed_heldout_runs": 132,
+    "full_ram_bytes_per_run": 256,
+    "padded_layout_runs": 2
+  }
+}

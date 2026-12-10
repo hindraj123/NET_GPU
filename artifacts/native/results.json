@@ -1,0 +1,127 @@
+{
+  "ordered_scalar": {
+    "cycles": 334,
+    "read": 24,
+    "write": 16
+  },
+  "arithmetic": {
+    "words": 10,
+    "threads": 7,
+    "stalled": true,
+    "xdsl_rom_equal": true,
+    "cycles": 119,
+    "reads": 0,
+    "writes": 2,
+    "bus_bytes": 8,
+    "enabled_store_bytes": 7,
+    "memory_bytes_verified": 256
+  },
+  "vector": {
+    "words": 11,
+    "threads": 7,
+    "stalled": true,
+    "xdsl_rom_equal": true,
+    "cycles": 147,
+    "reads": 4,
+    "writes": 2,
+    "bus_bytes": 24,
+    "enabled_store_bytes": 7,
+    "memory_bytes_verified": 256
+  },
+  "ordered": {
+    "words": 27,
+    "threads": 4,
+    "stalled": false,
+    "xdsl_rom_equal": true,
+    "cycles": 334,
+    "reads": 6,
+    "writes": 4,
+    "bus_bytes": 40,
+    "enabled_store_bytes": 16,
+    "memory_bytes_verified": 256
+  },
+  "permuted": {
+    "words": 27,
+    "threads": 8,
+    "stalled": false,
+    "xdsl_rom_equal": true,
+    "cycles": 346,
+    "reads": 20,
+    "writes": 8,
+    "bus_bytes": 112,
+    "enabled_store_bytes": 32,
+    "memory_bytes_verified": 256
+  },
+  "pairs_1": {
+    "words": 31,
+    "threads": 1,
+    "stalled": true,
+    "xdsl_rom_equal": true,
+    "cycles": 427,
+    "reads": 6,
+    "writes": 4,
+    "bus_bytes": 40,
+    "enabled_store_bytes": 4,
+    "memory_bytes_verified": 256
+  },
+  "pairs_2": {
+    "words": 31,
+    "threads": 2,
+    "stalled": true,
+    "xdsl_rom_equal": true,
+    "cycles": 455,
+    "reads": 6,
+    "writes": 8,
+    "bus_bytes": 56,
+    "enabled_store_bytes": 8,
+    "memory_bytes_verified": 256
+  },
+  "pairs_3": {
+    "words": 31,
+    "threads": 3,
+    "stalled": true,
+    "xdsl_rom_equal": true,
+    "cycles": 525,
+    "reads": 12,
+    "writes": 12,
+    "bus_bytes": 96,
+    "enabled_store_bytes": 12,
+    "memory_bytes_verified": 256
+  },
+  "pairs_5": {
+    "words": 31,
+    "threads": 5,
+    "stalled": true,
+    "xdsl_rom_equal": true,
+    "cycles": 574,
+    "reads": 20,
+    "writes": 20,
+    "bus_bytes": 160,
+    "enabled_store_bytes": 20,
+    "memory_bytes_verified": 256
+  },
+  "pairs_25": {
+    "words": 31,
+    "threads": 25,
+    "stalled": true,
+    "xdsl_rom_equal": true,
+    "cycles": 2156,
+    "reads": 90,
+    "writes": 100,
+    "bus_bytes": 760,
+    "enabled_store_bytes": 100,
+    "memory_bytes_verified": 256
+  },
+  "matmul": {
+    "words": 45,
+    "threads": 16,
+    "stalled": true,
+    "xdsl_rom_equal": true,
+    "cycles": 1085,
+    "reads": 32,
+    "writes": 4,
+    "bus_bytes": 144,
+    "enabled_store_bytes": 16,
+    "memory_bytes_verified": 256
+  }
+}

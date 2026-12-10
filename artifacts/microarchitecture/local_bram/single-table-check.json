@@ -1,0 +1,12 @@
+{
+  "scalar": {
+    "cycles": 302,
+    "logical_bytes_verified": 42,
+    "physical_bytes_verified": 256
+  },
+  "word": {
+    "cycles": 372,
+    "logical_bytes_verified": 42,
+    "physical_bytes_verified": 256
+  }
+}

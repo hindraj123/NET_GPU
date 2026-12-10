@@ -1,0 +1,68 @@
+diff --git a/src/gpu.sv b/src/gpu.sv
+index e3d8fcd..678c46b 100644
+--- a/src/gpu.sv
++++ b/src/gpu.sv
+@@ -34,15 +34,13 @@ module gpu #(
+     input wire [PROGRAM_MEM_NUM_CHANNELS-1:0] program_mem_read_ready,
+     input wire [PROGRAM_MEM_DATA_BITS-1:0] program_mem_read_data [PROGRAM_MEM_NUM_CHANNELS-1:0],
+ 
+-    // Data Memory
+-    output wire [DATA_MEM_NUM_CHANNELS-1:0] data_mem_read_valid,
+-    output wire [DATA_MEM_ADDR_BITS-1:0] data_mem_read_address [DATA_MEM_NUM_CHANNELS-1:0],
+-    input wire [DATA_MEM_NUM_CHANNELS-1:0] data_mem_read_ready,
+-    input wire [DATA_MEM_DATA_BITS-1:0] data_mem_read_data [DATA_MEM_NUM_CHANNELS-1:0],
+-    output wire [DATA_MEM_NUM_CHANNELS-1:0] data_mem_write_valid,
+-    output wire [DATA_MEM_ADDR_BITS-1:0] data_mem_write_address [DATA_MEM_NUM_CHANNELS-1:0],
+-    output wire [DATA_MEM_DATA_BITS-1:0] data_mem_write_data [DATA_MEM_NUM_CHANNELS-1:0],
+-    input wire [DATA_MEM_NUM_CHANNELS-1:0] data_mem_write_ready
++    // Single aligned word port. ready completes the transaction.
++    output wire word_valid, word_write,
++    output wire [DATA_MEM_ADDR_BITS-3:0] word_address,
++    output wire [31:0] word_wdata,
++    output wire [3:0] word_strobe,
++    input wire word_ready,
++    input wire [31:0] word_rdata
+ );
+     // Control
+     wire [7:0] thread_count;
+@@ -83,32 +81,14 @@ module gpu #(
+     );
+ 
+     // Data Memory Controller
+-    controller #(
+-        .ADDR_BITS(DATA_MEM_ADDR_BITS),
+-        .DATA_BITS(DATA_MEM_DATA_BITS),
+-        .NUM_CONSUMERS(NUM_LSUS),
+-        .NUM_CHANNELS(DATA_MEM_NUM_CHANNELS)
+-    ) data_memory_controller (
+-        .clk(clk),
+-        .reset(reset),
+-
+-        .consumer_read_valid(lsu_read_valid),
+-        .consumer_read_address(lsu_read_address),
+-        .consumer_read_ready(lsu_read_ready),
+-        .consumer_read_data(lsu_read_data),
+-        .consumer_write_valid(lsu_write_valid),
+-        .consumer_write_address(lsu_write_address),
+-        .consumer_write_data(lsu_write_data),
+-        .consumer_write_ready(lsu_write_ready),
+-
+-        .mem_read_valid(data_mem_read_valid),
+-        .mem_read_address(data_mem_read_address),
+-        .mem_read_ready(data_mem_read_ready),
+-        .mem_read_data(data_mem_read_data),
+-        .mem_write_valid(data_mem_write_valid),
+-        .mem_write_address(data_mem_write_address),
+-        .mem_write_data(data_mem_write_data),
+-        .mem_write_ready(data_mem_write_ready)
++    word_coalescer #(.ADDR_BITS(DATA_MEM_ADDR_BITS), .CORES(NUM_CORES),
++                     .LANES(THREADS_PER_BLOCK)) data_memory_controller (
++        .clk(clk), .reset(reset),
++        .rv(lsu_read_valid), .ra(lsu_read_address), .rr(lsu_read_ready), .rd(lsu_read_data),
++        .wv(lsu_write_valid), .wa(lsu_write_address), .wd(lsu_write_data), .wr(lsu_write_ready),
++        .word_valid(word_valid), .word_write(word_write), .word_address(word_address),
++        .word_wdata(word_wdata), .word_strobe(word_strobe),
++        .word_ready(word_ready), .word_rdata(word_rdata)
+     );
+ 
+     // Program Memory Controller

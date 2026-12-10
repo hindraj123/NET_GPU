@@ -1,0 +1,48 @@
+{
+  "baseline": {
+    "calibration": {
+      "runs": 6,
+      "mape": 3.271130067537253,
+      "mae_cycles": 12.0,
+      "max_absolute_cycles": 30.0,
+      "max_absolute_percent": 8.241758241758241
+    },
+    "suite": {
+      "runs": 78,
+      "mape": 3.7516113375577933,
+      "mae_cycles": 12.846153846153847,
+      "max_absolute_cycles": 70.0,
+      "max_absolute_percent": 12.195121951219512
+    },
+    "heldout": {
+      "runs": 104,
+      "mape": 3.5248533119422656,
+      "mae_cycles": 37.02884615384615,
+      "max_absolute_cycles": 240.0,
+      "max_absolute_percent": 11.131725417439704
+    }
+  },
+  "direct_skip": {
+    "calibration": {
+      "runs": 6,
+      "mape": 8.170362968634423,
+      "mae_cycles": 22.0,
+      "max_absolute_cycles": 60.0,
+      "max_absolute_percent": 22.813688212927758
+    },
+    "suite": {
+      "runs": 78,
+      "mape": 4.271962650092091,
+      "mae_cycles": 10.282051282051283,
+      "max_absolute_cycles": 60.0,
+      "max_absolute_percent": 22.813688212927758
+    },
+    "heldout": {
+      "runs": 104,
+      "mape": 4.299720882144097,
+      "mae_cycles": 21.25,
+      "max_absolute_cycles": 128.0,
+      "max_absolute_percent": 31.958762886597935
+    }
+  }
+}

@@ -1,0 +1,55 @@
+test_all_rules_roundtrip_and_reference (test_inet_compiler.InetTests.test_all_rules_roundtrip_and_reference) ... ok
+test_cross_pair_conflict (test_inet_compiler.InetTests.test_cross_pair_conflict) ... ok
+test_gpu_limits_and_unsupported_rules (test_inet_compiler.InetTests.test_gpu_limits_and_unsupported_rules) ... ok
+test_host_atomicity_and_replay (test_inet_compiler.InetTests.test_host_atomicity_and_replay) ... ok
+test_ir_rejects_duplicate_mixed_batches_and_corrupt_recipe (test_inet_compiler.InetTests.test_ir_rejects_duplicate_mixed_batches_and_corrupt_recipe) ... ok
+test_loops_and_internal_auxiliary_rejected_only_by_device (test_inet_compiler.InetTests.test_loops_and_internal_auxiliary_rejected_only_by_device) ... ok
+test_provenance (test_inet_compiler.InetTests.test_provenance) ... ok
+test_rtl_runtime_gather (test_inet_compiler.InetTests.test_rtl_runtime_gather) ... ok
+test_runtime_gather_same_rom_different_wiring (test_inet_compiler.InetTests.test_runtime_gather_same_rom_different_wiring) ... ok
+test_same_rom_follows_runtime_descriptors (test_inet_compiler.InetTests.test_same_rom_follows_runtime_descriptors) ... ok
+test_integrity_and_nonprincipal_connections (test_interaction_net.GraphTests.test_integrity_and_nonprincipal_connections) ... ok
+test_ports_and_ownership (test_interaction_net.GraphTests.test_ports_and_ownership) ... ok
+test_all_closed_binary_auxiliary_matchings (test_interaction_net.ReductionTests.test_all_closed_binary_auxiliary_matchings) ... ok
+test_annihilation_ordered_boundary (test_interaction_net.ReductionTests.test_annihilation_ordered_boundary) ... ok
+test_commutation_all_ports (test_interaction_net.ReductionTests.test_commutation_all_ports) ... ok
+test_commutation_followed_by_erasure_to_empty_net (test_interaction_net.ReductionTests.test_commutation_followed_by_erasure_to_empty_net) ... ok
+test_conflicting_batch_and_commuting_orders (test_interaction_net.ReductionTests.test_conflicting_batch_and_commuting_orders) ... ok
+test_custom_rule_stale_pair_and_unknown_pair (test_interaction_net.ReductionTests.test_custom_rule_stale_pair_and_unknown_pair) ... ok
+test_erasure_both_orientations (test_interaction_net.ReductionTests.test_erasure_both_orientations) ... ok
+test_failed_rule_is_atomic (test_interaction_net.ReductionTests.test_failed_rule_is_atomic) ... ok
+test_internal_paths_and_unrelated_wires (test_interaction_net.ReductionTests.test_internal_paths_and_unrelated_wires) ... ok
+test_sequential_discovers_new_pairs_and_enforces_budget (test_interaction_net.ReductionTests.test_sequential_discovers_new_pairs_and_enforces_budget) ... ok
+test_4x4_lane_addresses (test_matmul.MatmulTests.test_4x4_lane_addresses) ... ok
+test_dialect_round_trip (test_matmul.MatmulTests.test_dialect_round_trip) ... ok
+test_limits (test_matmul.MatmulTests.test_limits) ... ok
+test_rectangular_and_partial_blocks (test_matmul.MatmulTests.test_rectangular_and_partial_blocks) ... ok
+test_all_abis_roundtrip_reference_and_model (test_memory_layout.MemoryLayoutTests.test_all_abis_roundtrip_reference_and_model) ... ok
+test_ir_metadata_selection_and_permutations (test_memory_layout.MemoryLayoutTests.test_ir_metadata_selection_and_permutations) ... ok
+test_lane_patterns_and_alignment (test_memory_layout.MemoryLayoutTests.test_lane_patterns_and_alignment) ... ok
+test_scalar_rtl_profiles_wave_and_save (test_memory_layout.MemoryLayoutTests.test_scalar_rtl_profiles_wave_and_save) ... ok
+test_soa_transactional_commit (test_memory_layout.MemoryLayoutTests.test_soa_transactional_commit) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 1.430s
+
+OK
+INET RTL: 24 byte reads, 16 byte writes records 0003010204070506080b090a0c0f0d0e
+INET RTL: 24 byte reads, 16 byte writes records 0104020305080607090c0a0b0d000e0f
+RTL PASS: 16 output bytes matched; 128 byte reads, 16 byte writes
+tests/matmul_tb.sv:62: $finish called at 7730000 (1ps)
+ninja: no work to do.
+Test project /tmp/netgpu-native
+    Start 1: native-compiler
+1/2 Test #1: native-compiler ..................   Passed    0.19 sec
+    Start 2: native-hardware
+2/2 Test #2: native-hardware ..................   Passed    0.07 sec
+
+100% tests passed out of 2
+
+Total Test time (real) =   0.26 sec
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.003s
+
+OK

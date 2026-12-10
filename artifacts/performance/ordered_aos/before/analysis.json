@@ -1,0 +1,217 @@
+{
+  "accesses": [
+    {
+      "addresses": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "affine_mod256": {
+        "bias": 0,
+        "scale": 2
+      },
+      "block": 0,
+      "byte_offsets": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "max_words": 2,
+      "min_words": 2,
+      "pattern": "strided",
+      "pc": 8,
+      "store": false
+    },
+    {
+      "addresses": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "affine_mod256": {
+        "bias": 1,
+        "scale": 2
+      },
+      "block": 0,
+      "byte_offsets": [
+        1,
+        3,
+        1,
+        3
+      ],
+      "max_words": 2,
+      "min_words": 2,
+      "pattern": "strided",
+      "pc": 11,
+      "store": false
+    },
+    {
+      "addresses": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "affine_mod256": null,
+      "block": 0,
+      "byte_offsets": [],
+      "max_words": 4,
+      "min_words": 1,
+      "pattern": "unknown",
+      "pc": 12,
+      "store": false
+    },
+    {
+      "addresses": [
+        24,
+        28,
+        32,
+        36
+      ],
+      "affine_mod256": {
+        "bias": 24,
+        "scale": 4
+      },
+      "block": 0,
+      "byte_offsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_words": 4,
+      "min_words": 4,
+      "pattern": "strided",
+      "pc": 13,
+      "store": true
+    },
+    {
+      "addresses": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "affine_mod256": null,
+      "block": 0,
+      "byte_offsets": [],
+      "max_words": 4,
+      "min_words": 1,
+      "pattern": "unknown",
+      "pc": 16,
+      "store": false
+    },
+    {
+      "addresses": [
+        25,
+        29,
+        33,
+        37
+      ],
+      "affine_mod256": {
+        "bias": 25,
+        "scale": 4
+      },
+      "block": 0,
+      "byte_offsets": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "max_words": 4,
+      "min_words": 4,
+      "pattern": "strided",
+      "pc": 19,
+      "store": true
+    },
+    {
+      "addresses": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "affine_mod256": null,
+      "block": 0,
+      "byte_offsets": [],
+      "max_words": 4,
+      "min_words": 1,
+      "pattern": "unknown",
+      "pc": 22,
+      "store": false
+    },
+    {
+      "addresses": [
+        26,
+        30,
+        34,
+        38
+      ],
+      "affine_mod256": {
+        "bias": 26,
+        "scale": 4
+      },
+      "block": 0,
+      "byte_offsets": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "max_words": 4,
+      "min_words": 4,
+      "pattern": "strided",
+      "pc": 25,
+      "store": true
+    },
+    {
+      "addresses": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "affine_mod256": null,
+      "block": 0,
+      "byte_offsets": [],
+      "max_words": 4,
+      "min_words": 1,
+      "pattern": "unknown",
+      "pc": 26,
+      "store": false
+    },
+    {
+      "addresses": [
+        27,
+        31,
+        35,
+        39
+      ],
+      "affine_mod256": {
+        "bias": 27,
+        "scale": 4
+      },
+      "block": 0,
+      "byte_offsets": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_words": 4,
+      "min_words": 4,
+      "pattern": "strided",
+      "pc": 29,
+      "store": true
+    }
+  ],
+  "instructions": 31,
+  "max_words": 36,
+  "min_words": 24,
+  "registers": 5,
+  "scalar_transactions": 40
+}

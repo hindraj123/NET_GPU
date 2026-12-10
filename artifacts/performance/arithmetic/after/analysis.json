@@ -1,0 +1,74 @@
+{
+  "accesses": [
+    {
+      "addresses": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "affine_mod256": {
+        "bias": 0,
+        "scale": 1
+      },
+      "block": 0,
+      "byte_offsets": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "contiguous",
+      "pc": 8,
+      "store": true
+    },
+    {
+      "addresses": [
+        4,
+        5,
+        6
+      ],
+      "affine_mod256": {
+        "bias": 0,
+        "scale": 1
+      },
+      "block": 1,
+      "byte_offsets": [
+        0,
+        1,
+        2
+      ],
+      "max_words": 1,
+      "min_words": 1,
+      "pattern": "contiguous",
+      "pc": 8,
+      "store": true
+    }
+  ],
+  "instructions": 10,
+  "max_words": 2,
+  "min_words": 2,
+  "registers": 3,
+  "scalar_transactions": 7,
+  "optimization_candidates": {
+    "baseline": {
+      "registers": 3,
+      "rom": 10
+    },
+    "canonicalize": {
+      "registers": 3,
+      "rom": 10
+    },
+    "canonicalize_cse": {
+      "registers": 3,
+      "rom": 10
+    },
+    "rematerialize_constants": {
+      "registers": 3,
+      "rom": 11
+    },
+    "selected": "baseline"
+  }
+}

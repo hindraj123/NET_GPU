@@ -1,0 +1,57 @@
+{
+   "creator": "Yosys 0.71+post (git sha1 5628c13240f670b97aaaca3d47940c4afb8ff572, Release, AppleClang clang++ 21.0.0.21000401)",
+   "invocation": "stat -json ",
+   "modules": {
+      "\\gpu": {
+         "num_wires":         5096,
+         "num_wire_bits":     10980,
+         "num_pub_wires":     315,
+         "num_pub_wire_bits": 2444,
+         "num_ports":         17,
+         "num_port_bits":     116,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         5798,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$scopeinfo": 44,
+            "CARRY4": 319,
+            "FDRE": 2156,
+            "FDSE": 20,
+            "INV": 154,
+            "LUT2": 578,
+            "LUT3": 458,
+            "LUT4": 550,
+            "LUT5": 736,
+            "LUT6": 783
+         }
+      }
+   },
+      "design": {
+         "num_wires":         5096,
+         "num_wire_bits":     10980,
+         "num_pub_wires":     315,
+         "num_pub_wire_bits": 2444,
+         "num_ports":         17,
+         "num_port_bits":     116,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         5798,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$scopeinfo": 44,
+            "CARRY4": 319,
+            "FDRE": 2156,
+            "FDSE": 20,
+            "INV": 154,
+            "LUT2": 578,
+            "LUT3": 458,
+            "LUT4": 550,
+            "LUT5": 736,
+            "LUT6": 783
+         }
+      }
+}
+
